@@ -108,8 +108,8 @@ export const PlatformIcon3D: React.FC<PlatformIcon3DProps> = ({
           border: "border-zinc-400/35",
           innerGlow: "from-white/25 via-transparent to-transparent",
           svg: (
-            <svg viewBox="0 0 24 24" fill="currentColor" className="w-[22px] h-[22px] text-zinc-100 drop-shadow-[0_2px_4px_rgba(0,0,0,0.6)]">
-              <path d="M12.186 24C5.454 24 0 18.618 0 12.015 0 5.424 5.442 0 12.186 0c6.643 0 11.993 5.268 11.993 11.905 0 .61-.051 1.22-.152 1.821h-4.33a8.032 8.032 0 0 0-.253-1.821c0-4.418-3.364-7.853-7.258-7.853-4.053 0-7.342 3.49-7.342 7.963 0 4.474 3.289 7.963 7.342 7.963 2.502 0 4.743-1.328 5.867-3.468l3.69 2.122C19.467 21.849 16.038 24 12.186 24zm-.008-16.143c-2.316 0-4.195 1.879-4.195 4.195 0 2.316 1.879 4.195 4.195 4.195 2.316 0 4.195-1.879 4.195-4.195 0-2.316-1.879-4.195-4.195-4.195z" />
+            <svg viewBox="0 0 24 24" fill="currentColor" className="w-[22px] h-[22px] text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.6)]">
+              <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098c1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015c-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164c1.43 1.783 3.631 2.698 6.54 2.717c2.623-.02 4.358-.631 5.8-2.045c1.647-1.613 1.618-3.593 1.09-4.798c-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082c.88-.76 2.119-1.207 3.583-1.291a14 14 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32l-1.757-1.18c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388q.163.07.321.142c1.49.7 2.58 1.761 3.154 3.07c.797 1.82.871 4.79-1.548 7.158c-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69q-.362 0-.739.021c-1.836.103-2.98.946-2.916 2.143c.067 1.256 1.452 1.839 2.784 1.767c1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221Z" />
             </svg>
           ),
         };
@@ -155,18 +155,17 @@ export const PlatformIcon3D: React.FC<PlatformIcon3DProps> = ({
 
       case "companies-house":
         return {
-          bg: "bg-gradient-to-br from-[#1E3A8A] via-[#1E293B] to-[#0F172A]",
-          glow: "group-hover:shadow-[0_0_24px_rgba(250,204,21,0.35)]",
+          bg: "bg-gradient-to-br from-[#1E293B] via-[#0F172A] to-[#020617]",
+          glow: "group-hover:shadow-[0_0_24px_rgba(245,158,11,0.35)]",
           border: "border-amber-400/40",
-          innerGlow: "from-amber-300/30 via-transparent to-transparent",
+          innerGlow: "from-amber-300/25 via-transparent to-transparent",
           svg: (
-            <svg viewBox="0 0 24 24" fill="currentColor" className="w-[23px] h-[23px] text-amber-300 drop-shadow-[0_2px_4px_rgba(0,0,0,0.6)]">
-              {/* Official UK St Edward's Crown Stylized Silhouette */}
-              <path d="M12 2l1.6 3.2L16 4l-1 4.5 4-1.5-2 6H7l-2-6 4 1.5L8 4l2.4 1.2L12 2zM5 18h14v2H5v-2zm1 3h12v1H6v-1z" />
-              <circle cx="12" cy="1.5" r="1" fill="#FDE047" />
-              <circle cx="7" cy="3.5" r="0.8" fill="#FDE047" />
-              <circle cx="17" cy="3.5" r="0.8" fill="#FDE047" />
-            </svg>
+            <img
+              src="/companies-house-crown-transparent.png"
+              alt="Companies House UK Official Crown"
+              className="w-[28px] h-[28px] object-contain drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] filter brightness-110"
+              loading="lazy"
+            />
           ),
         };
 
@@ -187,17 +186,17 @@ export const PlatformIcon3D: React.FC<PlatformIcon3DProps> = ({
       case "digibizos":
       default:
         return {
-          bg: "bg-gradient-to-br from-[#8B5CF6] via-[#6366F1] to-[#312E81]",
-          glow: "group-hover:shadow-[0_0_24px_rgba(139,92,246,0.4)]",
+          bg: "bg-gradient-to-br from-[#18181B] via-[#09090B] to-[#000000]",
+          glow: "group-hover:shadow-[0_0_24px_rgba(168,85,247,0.4)]",
           border: "border-purple-400/40",
-          innerGlow: "from-white/35 via-transparent to-transparent",
+          innerGlow: "from-purple-400/25 via-transparent to-transparent",
           svg: (
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-[22px] h-[22px] text-purple-200 drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">
-              <path d="M12 2a4 4 0 0 0-4 4v6a4 4 0 0 0 8 0V6a4 4 0 0 0-4-4z" />
-              <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
-              <line x1="12" y1="19" x2="12" y2="23" />
-              <line x1="8" y1="23" x2="16" y2="23" />
-            </svg>
+            <img
+              src="/digibizos-hat-logo.png"
+              alt="DIGI BIZ OS"
+              className="w-[34px] h-[34px] object-cover rounded-full drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)]"
+              loading="lazy"
+            />
           ),
         };
     }
