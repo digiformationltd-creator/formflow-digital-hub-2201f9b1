@@ -56,6 +56,7 @@ const ResetPassword = lazy(() => import("./pages/ResetPassword"));
 const Admin = lazy(() => import("./pages/Admin"));
 const Unsubscribe = lazy(() => import("./pages/Unsubscribe"));
 const Checkout = lazy(() => import("./pages/Checkout"));
+const Linktree = lazy(() => import("./pages/Linktree"));
 
 const queryClient = new QueryClient();
 
@@ -158,6 +159,7 @@ const App = () => (
           <Route path="/admin/*" element={<Admin />} />
 
           <Route path="/checkout" element={<Checkout />} />
+          <Route path="/linktree" element={<Linktree />} />
           <Route path="/unsubscribe" element={<Unsubscribe />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
