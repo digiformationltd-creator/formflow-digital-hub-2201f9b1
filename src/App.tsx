@@ -160,6 +160,9 @@ const App = () => (
 
           <Route path="/checkout" element={<Checkout />} />
           <Route path="/linktree" element={<Linktree />} />
+          <Route path="/link-tree" element={<Linktree />} />
+          <Route path="/links" element={<Linktree />} />
+          <Route path="/bio" element={<Linktree />} />
           <Route path="/unsubscribe" element={<Unsubscribe />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
