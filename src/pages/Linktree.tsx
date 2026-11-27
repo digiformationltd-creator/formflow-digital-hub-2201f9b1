@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 
-// Per-platform hover glow & accent styling maps
+// Per-platform hover glow & accent styling maps for clean white cards
 const PLATFORM_THEMES: Record<
   LinktreeItem["icon"],
   {
@@ -29,82 +29,82 @@ const PLATFORM_THEMES: Record<
   }
 > = {
   website: {
-    borderHover: "hover:border-sky-400/60",
-    shadowHover: "hover:shadow-[0_12px_32px_-4px_rgba(14,165,233,0.3)]",
-    badgeStyle: "bg-sky-500/20 text-sky-300 border-sky-400/30",
-    arrowHover: "group-hover:text-sky-300 group-hover:bg-sky-500/20",
+    borderHover: "hover:border-sky-500",
+    shadowHover: "hover:shadow-[0_14px_32px_rgba(14,165,233,0.25)]",
+    badgeStyle: "bg-sky-50 text-sky-700 border-sky-200",
+    arrowHover: "group-hover:bg-sky-600 group-hover:text-white group-hover:border-sky-600",
   },
   whatsapp: {
-    borderHover: "hover:border-emerald-400/60",
-    shadowHover: "hover:shadow-[0_12px_32px_-4px_rgba(37,211,102,0.35)]",
-    badgeStyle: "bg-emerald-500/20 text-emerald-300 border-emerald-400/30",
-    arrowHover: "group-hover:text-emerald-300 group-hover:bg-emerald-500/20",
+    borderHover: "hover:border-emerald-500",
+    shadowHover: "hover:shadow-[0_14px_32px_rgba(37,211,102,0.25)]",
+    badgeStyle: "bg-emerald-50 text-emerald-700 border-emerald-200",
+    arrowHover: "group-hover:bg-emerald-600 group-hover:text-white group-hover:border-emerald-600",
   },
   facebook: {
-    borderHover: "hover:border-blue-400/60",
-    shadowHover: "hover:shadow-[0_12px_32px_-4px_rgba(37,99,235,0.3)]",
-    badgeStyle: "bg-blue-500/20 text-blue-300 border-blue-400/30",
-    arrowHover: "group-hover:text-blue-300 group-hover:bg-blue-500/20",
+    borderHover: "hover:border-blue-500",
+    shadowHover: "hover:shadow-[0_14px_32px_rgba(37,99,235,0.25)]",
+    badgeStyle: "bg-blue-50 text-blue-700 border-blue-200",
+    arrowHover: "group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-600",
   },
   instagram: {
-    borderHover: "hover:border-pink-400/60",
-    shadowHover: "hover:shadow-[0_12px_32px_-4px_rgba(225,48,108,0.35)]",
-    badgeStyle: "bg-pink-500/20 text-pink-300 border-pink-400/30",
-    arrowHover: "group-hover:text-pink-300 group-hover:bg-pink-500/20",
+    borderHover: "hover:border-pink-500",
+    shadowHover: "hover:shadow-[0_14px_32px_rgba(225,48,108,0.25)]",
+    badgeStyle: "bg-pink-50 text-pink-700 border-pink-200",
+    arrowHover: "group-hover:bg-pink-600 group-hover:text-white group-hover:border-pink-600",
   },
   youtube: {
-    borderHover: "hover:border-red-400/60",
-    shadowHover: "hover:shadow-[0_12px_32px_-4px_rgba(239,68,68,0.35)]",
-    badgeStyle: "bg-red-500/20 text-red-300 border-red-400/30",
-    arrowHover: "group-hover:text-red-300 group-hover:bg-red-500/20",
+    borderHover: "hover:border-red-500",
+    shadowHover: "hover:shadow-[0_14px_32px_rgba(239,68,68,0.25)]",
+    badgeStyle: "bg-red-50 text-red-700 border-red-200",
+    arrowHover: "group-hover:bg-red-600 group-hover:text-white group-hover:border-red-600",
   },
   linkedin: {
-    borderHover: "hover:border-sky-400/60",
-    shadowHover: "hover:shadow-[0_12px_32px_-4px_rgba(10,102,194,0.3)]",
-    badgeStyle: "bg-sky-600/20 text-sky-200 border-sky-400/30",
-    arrowHover: "group-hover:text-sky-300 group-hover:bg-sky-500/20",
+    borderHover: "hover:border-sky-600",
+    shadowHover: "hover:shadow-[0_14px_32px_rgba(10,102,194,0.25)]",
+    badgeStyle: "bg-sky-50 text-sky-800 border-sky-300",
+    arrowHover: "group-hover:bg-sky-700 group-hover:text-white group-hover:border-sky-700",
   },
   threads: {
-    borderHover: "hover:border-zinc-300/60",
-    shadowHover: "hover:shadow-[0_12px_32px_-4px_rgba(255,255,255,0.2)]",
-    badgeStyle: "bg-zinc-500/20 text-zinc-300 border-zinc-400/30",
-    arrowHover: "group-hover:text-white group-hover:bg-white/20",
+    borderHover: "hover:border-zinc-500",
+    shadowHover: "hover:shadow-[0_14px_32px_rgba(0,0,0,0.2)]",
+    badgeStyle: "bg-zinc-100 text-zinc-800 border-zinc-300",
+    arrowHover: "group-hover:bg-zinc-900 group-hover:text-white group-hover:border-zinc-900",
   },
   x: {
-    borderHover: "hover:border-white/60",
-    shadowHover: "hover:shadow-[0_12px_32px_-4px_rgba(255,255,255,0.2)]",
-    badgeStyle: "bg-white/15 text-white border-white/25",
-    arrowHover: "group-hover:text-white group-hover:bg-white/20",
+    borderHover: "hover:border-zinc-600",
+    shadowHover: "hover:shadow-[0_14px_32px_rgba(0,0,0,0.2)]",
+    badgeStyle: "bg-zinc-100 text-black border-zinc-300",
+    arrowHover: "group-hover:bg-black group-hover:text-white group-hover:border-black",
   },
   pinterest: {
-    borderHover: "hover:border-rose-400/60",
-    shadowHover: "hover:shadow-[0_12px_32px_-4px_rgba(230,0,35,0.35)]",
-    badgeStyle: "bg-rose-500/20 text-rose-300 border-rose-400/30",
-    arrowHover: "group-hover:text-rose-300 group-hover:bg-rose-500/20",
+    borderHover: "hover:border-rose-500",
+    shadowHover: "hover:shadow-[0_14px_32px_rgba(230,0,35,0.25)]",
+    badgeStyle: "bg-rose-50 text-rose-700 border-rose-200",
+    arrowHover: "group-hover:bg-rose-600 group-hover:text-white group-hover:border-rose-600",
   },
   github: {
-    borderHover: "hover:border-purple-400/60",
-    shadowHover: "hover:shadow-[0_12px_32px_-4px_rgba(168,85,247,0.3)]",
-    badgeStyle: "bg-purple-500/20 text-purple-300 border-purple-400/30",
-    arrowHover: "group-hover:text-purple-300 group-hover:bg-purple-500/20",
+    borderHover: "hover:border-purple-500",
+    shadowHover: "hover:shadow-[0_14px_32px_rgba(168,85,247,0.25)]",
+    badgeStyle: "bg-purple-50 text-purple-700 border-purple-200",
+    arrowHover: "group-hover:bg-purple-600 group-hover:text-white group-hover:border-purple-600",
   },
   "companies-house": {
-    borderHover: "hover:border-amber-400/70",
-    shadowHover: "hover:shadow-[0_12px_32px_-4px_rgba(245,158,11,0.35)]",
-    badgeStyle: "bg-amber-500/20 text-amber-300 border-amber-400/30",
-    arrowHover: "group-hover:text-amber-300 group-hover:bg-amber-500/20",
+    borderHover: "hover:border-amber-500",
+    shadowHover: "hover:shadow-[0_14px_32px_rgba(245,158,11,0.25)]",
+    badgeStyle: "bg-amber-50 text-amber-800 border-amber-300",
+    arrowHover: "group-hover:bg-amber-600 group-hover:text-white group-hover:border-amber-600",
   },
   email: {
-    borderHover: "hover:border-cyan-400/60",
-    shadowHover: "hover:shadow-[0_12px_32px_-4px_rgba(6,182,212,0.3)]",
-    badgeStyle: "bg-cyan-500/20 text-cyan-300 border-cyan-400/30",
-    arrowHover: "group-hover:text-cyan-300 group-hover:bg-cyan-500/20",
+    borderHover: "hover:border-cyan-500",
+    shadowHover: "hover:shadow-[0_14px_32px_rgba(6,182,212,0.25)]",
+    badgeStyle: "bg-cyan-50 text-cyan-800 border-cyan-200",
+    arrowHover: "group-hover:bg-cyan-600 group-hover:text-white group-hover:border-cyan-600",
   },
   digibizos: {
-    borderHover: "hover:border-violet-400/60",
-    shadowHover: "hover:shadow-[0_12px_32px_-4px_rgba(147,51,234,0.35)]",
-    badgeStyle: "bg-violet-500/20 text-violet-300 border-violet-400/30",
-    arrowHover: "group-hover:text-violet-300 group-hover:bg-violet-500/20",
+    borderHover: "hover:border-violet-500",
+    shadowHover: "hover:shadow-[0_14px_32px_rgba(147,51,234,0.25)]",
+    badgeStyle: "bg-violet-50 text-violet-800 border-violet-200",
+    arrowHover: "group-hover:bg-violet-600 group-hover:text-white group-hover:border-violet-600",
   },
 };
 
@@ -266,14 +266,14 @@ export default function Linktree() {
                 href={item.url}
                 target={item.url.startsWith("mailto:") ? undefined : "_blank"}
                 rel={item.url.startsWith("mailto:") ? undefined : "noopener noreferrer"}
-                className={`group relative flex items-center justify-between p-3.5 sm:p-4 rounded-2xl transition-all duration-300 border backdrop-blur-xl ${
+                className={`group relative flex items-center justify-between p-3.5 sm:p-4 rounded-2xl transition-all duration-300 bg-white border ${
                   item.highlight
-                    ? "bg-gradient-to-r from-[#171F2D]/95 via-[#111622]/95 to-[#0B0F17]/95 border-sky-500/35 shadow-[0_8px_24px_-4px_rgba(14,165,233,0.2),inset_0_1px_1px_rgba(255,255,255,0.2)]"
-                    : "bg-gradient-to-r from-[#121620]/95 via-[#0E121A]/90 to-[#0A0D14]/95 border-white/10 shadow-[0_6px_20px_-4px_rgba(0,0,0,0.7),inset_0_1px_1px_rgba(255,255,255,0.08)]"
-                } ${theme.borderHover} ${theme.shadowHover} hover:scale-[1.02] hover:-translate-y-0.5 active:scale-[0.985]`}
+                    ? "border-sky-400 ring-2 ring-sky-400/30 shadow-[0_10px_25px_-3px_rgba(14,165,233,0.3),0_4px_10px_rgba(0,0,0,0.15)]"
+                    : "border-slate-200/90 shadow-[0_6px_20px_-3px_rgba(0,0,0,0.3),0_2px_6px_rgba(0,0,0,0.1)]"
+                } ${theme.borderHover} ${theme.shadowHover} hover:scale-[1.02] hover:-translate-y-1 active:scale-[0.985]`}
               >
-                {/* Physical Glass Top Specular Edge Highlight */}
-                <div className="absolute inset-x-0 top-0 h-[1.5px] bg-gradient-to-r from-transparent via-white/20 to-transparent rounded-t-2xl pointer-events-none" />
+                {/* Clean Top Highlight */}
+                <div className="absolute inset-x-0 top-0 h-[1.5px] bg-gradient-to-r from-transparent via-slate-100 to-transparent rounded-t-2xl pointer-events-none" />
 
                 {/* Left Side: 3D Platform Icon + Title + Description */}
                 <div className="flex items-center gap-3.5 min-w-0 pr-2">
@@ -281,26 +281,26 @@ export default function Linktree() {
                   
                   <div className="flex flex-col min-w-0 text-left">
                     <div className="flex items-center gap-2 flex-wrap">
-                      <span className="text-[15px] sm:text-base font-bold text-white tracking-tight group-hover:text-white transition-colors">
+                      <span className="text-[15px] sm:text-base font-extrabold text-slate-900 tracking-tight group-hover:text-black transition-colors">
                         {item.title}
                       </span>
                       {item.badge && (
                         <span
-                          className={`text-[10px] font-bold uppercase px-2 py-0.5 rounded-full border tracking-wider ${theme.badgeStyle}`}
+                          className={`text-[10px] font-bold uppercase px-2.5 py-0.5 rounded-full border tracking-wider ${theme.badgeStyle}`}
                         >
                           {item.badge}
                         </span>
                       )}
                     </div>
-                    <span className="text-xs sm:text-[13px] text-slate-300/80 group-hover:text-slate-200 transition-colors truncate">
+                    <span className="text-xs sm:text-[13px] font-medium text-slate-600 group-hover:text-slate-800 transition-colors truncate">
                       {item.subtitle}
                     </span>
                   </div>
                 </div>
 
-                {/* Right Side: Distinct Circular 3D Navigation Action */}
+                {/* Right Side: Distinct Circular Navigation Action */}
                 <div
-                  className={`shrink-0 w-8 h-8 rounded-full bg-white/[0.04] border border-white/10 flex items-center justify-center text-slate-400 transition-all duration-300 ${theme.arrowHover} group-hover:scale-105 group-hover:border-white/30`}
+                  className={`shrink-0 w-8 h-8 rounded-full bg-slate-100 border border-slate-200/90 flex items-center justify-center text-slate-600 transition-all duration-300 ${theme.arrowHover} group-hover:scale-105 shadow-sm`}
                 >
                   <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-300" />
                 </div>
