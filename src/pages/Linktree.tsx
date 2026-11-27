@@ -266,14 +266,14 @@ export default function Linktree() {
                 href={item.url}
                 target={item.url.startsWith("mailto:") ? undefined : "_blank"}
                 rel={item.url.startsWith("mailto:") ? undefined : "noopener noreferrer"}
-                className={`group relative flex items-center justify-between p-3.5 sm:p-4 rounded-2xl transition-all duration-300 bg-white border text-on-light linktree-card ${
+                className={`group relative flex items-center justify-between p-3.5 sm:p-4 rounded-2xl transition-all duration-300 bg-gradient-to-b from-[#ECEFF2] via-[#DFE3E8] to-[#CDD3DA] border text-on-light linktree-card ${
                   item.highlight
-                    ? "border-sky-400 ring-2 ring-sky-400/30 shadow-[0_10px_25px_-3px_rgba(14,165,233,0.3),0_4px_10px_rgba(0,0,0,0.15)]"
-                    : "border-slate-200/90 shadow-[0_6px_20px_-3px_rgba(0,0,0,0.3),0_2px_6px_rgba(0,0,0,0.1)]"
+                    ? "border-sky-400 ring-2 ring-sky-400/40 shadow-[0_12px_28px_-3px_rgba(14,165,233,0.35),inset_0_1.5px_2px_rgba(255,255,255,0.9),inset_0_-1.5px_2px_rgba(0,0,0,0.1)]"
+                    : "border-slate-300/80 shadow-[0_8px_24px_-4px_rgba(0,0,0,0.35),inset_0_1.5px_2px_rgba(255,255,255,0.85),inset_0_-1px_2px_rgba(0,0,0,0.08)]"
                 } ${theme.borderHover} ${theme.shadowHover} hover:scale-[1.02] hover:-translate-y-1 active:scale-[0.985]`}
               >
-                {/* Clean Top Highlight */}
-                <div className="absolute inset-x-0 top-0 h-[1.5px] bg-gradient-to-r from-transparent via-slate-100 to-transparent rounded-t-2xl pointer-events-none" />
+                {/* Metallic Chrome Top Specular Highlight */}
+                <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-white to-transparent rounded-t-2xl pointer-events-none opacity-90" />
 
                 {/* Left Side: 3D Platform Icon + Title + Description */}
                 <div className="flex items-center gap-3.5 min-w-0 pr-2">
