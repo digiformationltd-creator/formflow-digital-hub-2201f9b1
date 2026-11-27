@@ -102,10 +102,15 @@ body div:not(.text-on-light):not(.text-on-light *) {
   color: inherit;
 }
 .linktree-card-title {
-  color: #0f172a !important;
+  color: #000000 !important;
 }
 .linktree-card-subtitle {
-  color: #475569 !important;
+  color: #0f172a !important;
+}
+.linktree-card-badge {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
 }
 .linktree-card-arrow {
   color: #334155 !important;
@@ -114,7 +119,13 @@ body div:not(.text-on-light):not(.text-on-light *) {
   color: #000000 !important;
 }
 .group:hover .linktree-card-subtitle {
-  color: #1e293b !important;
+  color: #000000 !important;
+}
+.group:hover .linktree-card-badge {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+  border-color: #94a3b8 !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15) !important;
 }
 .group:hover .linktree-card-arrow {
   color: #ffffff !important;

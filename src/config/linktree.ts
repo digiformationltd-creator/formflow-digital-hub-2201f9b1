@@ -44,7 +44,7 @@ export interface LinktreeProfile {
 export const LINKTREE_PROFILE: LinktreeProfile = {
   name: "DigiFormation LTD",
   slogan: "From Business Setup to Success",
-  bio: "Official digital hub for UK LTD & US LLC company formation, banking solutions, and corporate compliance services.",
+  bio: "Empowering global entrepreneurs with comprehensive UK & USA company formation, international business banking setups, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon.",
   registrationNumber: "16994903",
   registrationUrl: "https://find-and-update.company-information.service.gov.uk/company/16994903",
   address: "71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, UK",

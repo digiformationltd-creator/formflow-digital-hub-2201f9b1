@@ -223,8 +223,13 @@ export default function Linktree() {
           </h1>
 
           {/* Official Slogan */}
-          <p className="text-sm sm:text-[15px] font-semibold text-slate-300 tracking-wide mb-3.5">
+          <p className="text-sm sm:text-[15px] font-semibold text-slate-300 tracking-wide mb-2.5">
             {LINKTREE_PROFILE.slogan}
+          </p>
+
+          {/* 2-3 Line Generic Services Description */}
+          <p className="max-w-md sm:max-w-lg text-xs sm:text-[13px] leading-relaxed text-slate-300/90 font-medium px-2 mb-4 text-center">
+            {LINKTREE_PROFILE.bio}
           </p>
 
           {/* Verification Badge + Quick CTA */}
@@ -289,21 +294,26 @@ export default function Linktree() {
                     <div className="flex items-center gap-2 flex-wrap">
                       <span
                         className="linktree-card-title text-[15px] sm:text-base font-extrabold tracking-tight transition-colors"
-                        style={{ color: "#0f172a" }}
+                        style={{ color: "#000000" }}
                       >
                         {item.title}
                       </span>
                       {item.badge && (
                         <span
-                          className={`text-[10px] font-bold uppercase px-2.5 py-0.5 rounded-full border tracking-wider ${theme.badgeStyle}`}
+                          className="linktree-card-badge inline-flex items-center text-[10px] sm:text-[10.5px] font-black uppercase px-2.5 py-0.5 rounded-md border border-slate-300 bg-white shadow-[0_1px_2px_rgba(0,0,0,0.08)] tracking-wider shrink-0"
+                          style={{
+                            color: "#000000",
+                            backgroundColor: "#ffffff",
+                            borderColor: "#cbd5e1",
+                          }}
                         >
                           {item.badge}
                         </span>
                       )}
                     </div>
                     <span
-                      className="linktree-card-subtitle text-xs sm:text-[13px] font-medium transition-colors truncate"
-                      style={{ color: "#475569" }}
+                      className="linktree-card-subtitle text-xs sm:text-[13px] font-semibold transition-colors truncate"
+                      style={{ color: "#0f172a" }}
                     >
                       {item.subtitle}
                     </span>
