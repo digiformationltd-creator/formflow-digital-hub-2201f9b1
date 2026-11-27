@@ -1,9 +1,10 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { useSeo } from "@/lib/seo";
 import { LINKTREE_PROFILE, LINKTREE_LINKS, type LinktreeItem } from "@/config/linktree";
 import { PlatformIcon3D } from "@/components/linktree/PlatformIcon3D";
 import logoOfficial from "@/assets/digiformation-logo-official.png";
+import founderImg from "@/assets/founder-haroon.webp";
 import { trackLinktreeClick } from "@/lib/linktree-analytics";
 import {
   ArrowUpRight,
@@ -108,6 +109,19 @@ const PLATFORM_THEMES: Record<
 
 export default function Linktree() {
   const [copied, setCopied] = useState(false);
+  const [activeAvatar, setActiveAvatar] = useState<"logo" | "founder">("logo");
+
+  // Auto-alternate profile picture every 30 seconds (30s Logo ↔ 30s Muhammad Haroon)
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setActiveAvatar((prev) => (prev === "logo" ? "founder" : "logo"));
+    }, 30000);
+    return () => clearInterval(timer);
+  }, []);
+
+  const toggleAvatar = () => {
+    setActiveAvatar((prev) => (prev === "logo" ? "founder" : "logo"));
+  };
 
   useSeo({
     title: "DigiFormation LTD | Official Links & Social Channels",
@@ -187,31 +201,97 @@ export default function Linktree() {
 
         {/* Profile Header */}
         <header className="flex flex-col items-center text-center w-full mb-8">
-          {/* 3D Glass Emblem Container for Official Logo */}
-          <div className="relative mb-5 group">
+          {/* 3D Glass Emblem Container with 30s Auto-Alternating Profile (30s Logo ↔ 30s Muhammad Haroon) */}
+          <div className="relative mb-5 group flex flex-col items-center">
             {/* Soft Ambient Radial Halo */}
             <div className="absolute -inset-2 rounded-full bg-gradient-to-tr from-sky-500/25 via-white/15 to-indigo-500/25 blur-lg opacity-80 group-hover:opacity-100 transition-opacity duration-500" />
 
-            {/* Double Chamfered 3D Ring */}
-            <div className="relative w-28 h-28 sm:w-32 sm:h-32 rounded-full p-[3px] bg-gradient-to-b from-white/40 via-white/15 to-transparent shadow-[0_16px_36px_rgba(0,0,0,0.85),inset_0_1.5px_2px_rgba(255,255,255,0.5)]">
-              <div className="w-full h-full rounded-full bg-gradient-to-b from-[#131722] to-[#0A0D14] flex items-center justify-center overflow-hidden p-4 border border-white/15 shadow-inner">
-                <img
-                  src={logoOfficial}
-                  alt="DigiFormation LTD Official Logo"
-                  className="w-full h-full object-contain filter drop-shadow-[0_6px_12px_rgba(0,0,0,0.7)] group-hover:scale-105 transition-transform duration-300"
-                  width={128}
-                  height={128}
-                  loading="eager"
-                />
-              </div>
-            </div>
-
-            {/* Official Verification Check Badge */}
-            <div
-              title="Verified UK Registered Entity (#16994903)"
-              className="absolute bottom-0 right-0 w-8 h-8 rounded-full bg-[#0F172A] p-0.5 border border-sky-400/60 shadow-[0_4px_12px_rgba(0,0,0,0.9)] flex items-center justify-center group-hover:scale-110 transition-transform"
+            {/* Double Chamfered 3D Ring — Clickable to alternate immediately */}
+            <button
+              type="button"
+              onClick={toggleAvatar}
+              title={
+                activeAvatar === "logo"
+                  ? "Showing DigiFormation Logo (Auto-switches to Muhammad Haroon every 30s • Click to toggle)"
+                  : "Showing Muhammad Haroon — Founder & Director (Auto-switches to Logo every 30s • Click to toggle)"
+              }
+              className="relative w-28 h-28 sm:w-32 sm:h-32 rounded-full p-[3px] bg-gradient-to-b from-white/40 via-white/15 to-transparent shadow-[0_16px_36px_rgba(0,0,0,0.85),inset_0_1.5px_2px_rgba(255,255,255,0.5)] cursor-pointer focus:outline-none focus:ring-2 focus:ring-sky-400/50 block group-hover:scale-[1.03] active:scale-95 transition-transform duration-300"
             >
-              <CheckCircle2 className="w-5 h-5 text-sky-400 fill-sky-400/20" />
+              <div className="relative w-full h-full rounded-full bg-gradient-to-b from-[#131722] to-[#0A0D14] overflow-hidden border border-white/15 shadow-inner">
+                {/* Layer 1: Official DigiFormation Metallic Chrome Logo */}
+                <div
+                  className={`absolute inset-0 flex items-center justify-center p-3.5 transition-all duration-700 ease-in-out ${
+                    activeAvatar === "logo"
+                      ? "opacity-100 scale-100 z-10 pointer-events-auto"
+                      : "opacity-0 scale-90 z-0 pointer-events-none"
+                  }`}
+                >
+                  <img
+                    src={logoOfficial}
+                    alt="DigiFormation LTD Official Logo"
+                    className="w-full h-full object-contain filter drop-shadow-[0_6px_12px_rgba(0,0,0,0.7)]"
+                    width={128}
+                    height={128}
+                    loading="eager"
+                  />
+                </div>
+
+                {/* Layer 2: Founder Muhammad Haroon Executive Portrait */}
+                <div
+                  className={`absolute inset-0 flex items-center justify-center transition-all duration-700 ease-in-out ${
+                    activeAvatar === "founder"
+                      ? "opacity-100 scale-100 z-10 pointer-events-auto"
+                      : "opacity-0 scale-90 z-0 pointer-events-none"
+                  }`}
+                >
+                  <img
+                    src={founderImg}
+                    alt="Muhammad Haroon — Founder & Director of DigiFormation LTD"
+                    className="w-full h-full object-cover object-top filter drop-shadow-[0_6px_12px_rgba(0,0,0,0.7)]"
+                    width={128}
+                    height={128}
+                    loading="eager"
+                  />
+                </div>
+              </div>
+
+              {/* Official Verification Check Badge */}
+              <div
+                title={
+                  activeAvatar === "founder"
+                    ? "Muhammad Haroon — Founder & Director (#16994903)"
+                    : "Verified UK Registered Entity (#16994903)"
+                }
+                className="absolute bottom-0 right-0 w-8 h-8 rounded-full bg-[#0F172A] p-0.5 border border-sky-400/60 shadow-[0_4px_12px_rgba(0,0,0,0.9)] flex items-center justify-center group-hover:scale-110 transition-transform z-20"
+              >
+                <CheckCircle2 className="w-5 h-5 text-sky-400 fill-sky-400/20" />
+              </div>
+            </button>
+
+            {/* Subtle 30s Cycle Indicator Dots */}
+            <div className="flex items-center justify-center gap-1.5 mt-2.5 z-20">
+              <button
+                type="button"
+                onClick={() => setActiveAvatar("logo")}
+                title="DigiFormation Logo (30s)"
+                className={`h-1.5 rounded-full transition-all duration-300 ${
+                  activeAvatar === "logo"
+                    ? "w-5 bg-sky-400 shadow-[0_0_8px_rgba(56,189,248,0.8)]"
+                    : "w-1.5 bg-white/20 hover:bg-white/40"
+                }`}
+                aria-label="Logo avatar view"
+              />
+              <button
+                type="button"
+                onClick={() => setActiveAvatar("founder")}
+                title="Muhammad Haroon — Founder (30s)"
+                className={`h-1.5 rounded-full transition-all duration-300 ${
+                  activeAvatar === "founder"
+                    ? "w-5 bg-sky-400 shadow-[0_0_8px_rgba(56,189,248,0.8)]"
+                    : "w-1.5 bg-white/20 hover:bg-white/40"
+                }`}
+                aria-label="Founder avatar view"
+              />
             </div>
           </div>
 
