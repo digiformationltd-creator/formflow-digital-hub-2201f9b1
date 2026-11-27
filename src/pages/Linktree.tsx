@@ -266,7 +266,7 @@ export default function Linktree() {
                 href={item.url}
                 target={item.url.startsWith("mailto:") ? undefined : "_blank"}
                 rel={item.url.startsWith("mailto:") ? undefined : "noopener noreferrer"}
-                className={`group relative flex items-center justify-between p-3.5 sm:p-4 rounded-2xl transition-all duration-300 bg-white border ${
+                className={`group relative flex items-center justify-between p-3.5 sm:p-4 rounded-2xl transition-all duration-300 bg-white border text-on-light linktree-card ${
                   item.highlight
                     ? "border-sky-400 ring-2 ring-sky-400/30 shadow-[0_10px_25px_-3px_rgba(14,165,233,0.3),0_4px_10px_rgba(0,0,0,0.15)]"
                     : "border-slate-200/90 shadow-[0_6px_20px_-3px_rgba(0,0,0,0.3),0_2px_6px_rgba(0,0,0,0.1)]"
@@ -281,7 +281,10 @@ export default function Linktree() {
                   
                   <div className="flex flex-col min-w-0 text-left">
                     <div className="flex items-center gap-2 flex-wrap">
-                      <span className="text-[15px] sm:text-base font-extrabold text-slate-900 tracking-tight group-hover:text-black transition-colors">
+                      <span
+                        className="linktree-card-title text-[15px] sm:text-base font-extrabold tracking-tight transition-colors"
+                        style={{ color: "#0f172a" }}
+                      >
                         {item.title}
                       </span>
                       {item.badge && (
@@ -292,7 +295,10 @@ export default function Linktree() {
                         </span>
                       )}
                     </div>
-                    <span className="text-xs sm:text-[13px] font-medium text-slate-600 group-hover:text-slate-800 transition-colors truncate">
+                    <span
+                      className="linktree-card-subtitle text-xs sm:text-[13px] font-medium transition-colors truncate"
+                      style={{ color: "#475569" }}
+                    >
                       {item.subtitle}
                     </span>
                   </div>
@@ -300,7 +306,8 @@ export default function Linktree() {
 
                 {/* Right Side: Distinct Circular Navigation Action */}
                 <div
-                  className={`shrink-0 w-8 h-8 rounded-full bg-slate-100 border border-slate-200/90 flex items-center justify-center text-slate-600 transition-all duration-300 ${theme.arrowHover} group-hover:scale-105 shadow-sm`}
+                  className={`shrink-0 w-8 h-8 rounded-full bg-slate-100 border border-slate-200/90 flex items-center justify-center transition-all duration-300 ${theme.arrowHover} group-hover:scale-105 shadow-sm linktree-card-arrow`}
+                  style={{ color: "#334155" }}
                 >
                   <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-300" />
                 </div>
