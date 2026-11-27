@@ -4,17 +4,15 @@ import { useSeo } from "@/lib/seo";
 import { LINKTREE_PROFILE, LINKTREE_LINKS, type LinktreeItem } from "@/config/linktree";
 import { PlatformIcon3D } from "@/components/linktree/PlatformIcon3D";
 import logoOfficial from "@/assets/digiformation-logo-official.png";
+import { trackLinktreeClick } from "@/lib/linktree-analytics";
 import {
   ArrowUpRight,
   CheckCircle2,
   Share2,
   Copy,
   Check,
-  Building2,
   ShieldCheck,
   Globe,
-  MessageCircle,
-  ExternalLink,
 } from "lucide-react";
 import { toast } from "sonner";
 
@@ -247,6 +245,13 @@ export default function Linktree() {
               href="https://wa.me/923164467464"
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackLinktreeClick({
+                id: "whatsapp",
+                title: "WhatsApp Direct Advisory (Top Quick Action)",
+                subtitle: "+92 316 4467464",
+                url: "https://wa.me/923164467464",
+                icon: "whatsapp",
+              })}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-950/60 border border-emerald-500/30 hover:border-emerald-400/60 text-xs font-semibold text-emerald-300 hover:text-white transition-all shadow-sm"
             >
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
@@ -266,6 +271,7 @@ export default function Linktree() {
                 href={item.url}
                 target={item.url.startsWith("mailto:") ? undefined : "_blank"}
                 rel={item.url.startsWith("mailto:") ? undefined : "noopener noreferrer"}
+                onClick={() => trackLinktreeClick(item)}
                 className={`group relative flex items-center justify-between p-3.5 sm:p-4 rounded-2xl transition-all duration-300 bg-gradient-to-b from-[#ECEFF2] via-[#DFE3E8] to-[#CDD3DA] border text-on-light linktree-card ${
                   item.highlight
                     ? "border-sky-400 ring-2 ring-sky-400/40 shadow-[0_12px_28px_-3px_rgba(14,165,233,0.35),inset_0_1.5px_2px_rgba(255,255,255,0.9),inset_0_-1.5px_2px_rgba(0,0,0,0.1)]"
@@ -315,35 +321,6 @@ export default function Linktree() {
             );
           })}
         </section>
-
-        {/* Bottom Corporate Footnote & Verification */}
-        <footer className="w-full text-center flex flex-col items-center gap-3.5 pt-7 border-t border-white/10">
-          <div className="flex items-center gap-2 text-xs text-slate-300">
-            <Building2 className="w-4 h-4 text-slate-400" />
-            <span>{LINKTREE_PROFILE.address}</span>
-          </div>
-
-          <div className="flex items-center gap-4 text-xs font-medium">
-            <Link
-              to="/"
-              className="text-sky-300 hover:text-white transition-colors flex items-center gap-1 hover:underline"
-            >
-              <Globe className="w-3.5 h-3.5 text-sky-400" />
-              <span>Visit Official Website</span>
-            </Link>
-            <span className="text-slate-600">•</span>
-            <a
-              href={`mailto:${LINKTREE_PROFILE.supportEmail}`}
-              className="text-slate-300 hover:text-white transition-colors hover:underline"
-            >
-              {LINKTREE_PROFILE.supportEmail}
-            </a>
-          </div>
-
-          <p className="text-[11px] text-slate-500 mt-1">
-            © {new Date().getFullYear()} DigiFormation LTD. All rights reserved.
-          </p>
-        </footer>
       </main>
     </div>
   );

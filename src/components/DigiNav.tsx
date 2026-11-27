@@ -65,7 +65,7 @@ const DigiNav = () => {
         <div className="flex items-center gap-2 sm:gap-3 min-w-0">
           <span className="opacity-70 hidden sm:inline">Follow us:</span>
           <div className="flex items-center gap-1 sm:gap-2">
-            <a href="https://www.facebook.com/share/1D676UBQw5/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="p-1.5 -m-0.5 inline-flex items-center justify-center min-w-[32px] min-h-[32px] opacity-80 hover:opacity-100 transition">
+            <a href="https://www.facebook.com/share/19qzynT67v/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="p-1.5 -m-0.5 inline-flex items-center justify-center min-w-[32px] min-h-[32px] opacity-80 hover:opacity-100 transition">
               <Facebook className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
             </a>
             <a href="https://www.instagram.com/digiformationltd?igsh=ejBoMmFsOXFpMmdw" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="p-1.5 -m-0.5 inline-flex items-center justify-center min-w-[32px] min-h-[32px] opacity-80 hover:opacity-100 transition">

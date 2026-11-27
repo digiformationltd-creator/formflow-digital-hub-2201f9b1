@@ -14,7 +14,7 @@ const WhatsAppIcon = ({ className = "w-4 h-4" }: { className?: string }) => (
 
 const socials = [
   { name: "WhatsApp", href: "https://wa.me/923164467464", icon: WhatsAppIcon },
-  { name: "Facebook", href: "https://www.facebook.com/share/1D676UBQw5/", icon: Facebook },
+  { name: "Facebook", href: "https://www.facebook.com/share/19qzynT67v/", icon: Facebook },
   { name: "Instagram", href: "https://www.instagram.com/digiformationltd?igsh=ejBoMmFsOXFpMmdw", icon: Instagram },
   { name: "YouTube", href: "https://www.youtube.com/@digiformationltd", icon: Youtube },
   { name: "LinkedIn", href: "https://www.linkedin.com/in/muhammad-haroon-9a9945366", icon: Linkedin },

@@ -1,5 +1,5 @@
 import { isRecord } from "@/businessos/lib/dataContracts";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState, lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import {
@@ -8,7 +8,10 @@ import {
 import {
   Activity, AlertTriangle, CheckCircle2, Download, RefreshCw, Search,
   Sparkles, ShieldAlert, Undo2, Users, Zap, BarChart3, History, Gauge,
+  Share2,
 } from "lucide-react";
+
+const OsLinktreeAnalytics = lazy(() => import("@/businessos/pages/OsLinktreeAnalytics"));
 
 // ─────────────────────────────────────────────────────────────
 // Types
@@ -120,6 +123,7 @@ export default function OsAnalytics() {
           <TabsTrigger value="health"     className="data-[state=active]:bg-white/10 gap-1.5"><Activity className="w-3.5 h-3.5" /> Automation Health</TabsTrigger>
           <TabsTrigger value="performance" className="data-[state=active]:bg-white/10 gap-1.5"><Gauge className="w-3.5 h-3.5" /> Performance</TabsTrigger>
           <TabsTrigger value="insights"   className="data-[state=active]:bg-white/10 gap-1.5"><ShieldAlert className="w-3.5 h-3.5" /> Command Insights</TabsTrigger>
+          <TabsTrigger value="linktree"   className="data-[state=active]:bg-white/10 gap-1.5"><Share2 className="w-3.5 h-3.5" /> Linktree Bio</TabsTrigger>
           <TabsTrigger value="audit"      className="data-[state=active]:bg-white/10 gap-1.5"><History className="w-3.5 h-3.5" /> Audit Explorer</TabsTrigger>
         </TabsList>
 
@@ -199,6 +203,13 @@ export default function OsAnalytics() {
             candidates for clearer Help-Center examples or stricter preview hints. Use this list to prioritise
             documentation updates — no code changes required.
           </div>
+        </TabsContent>
+
+        {/* LINKTREE ANALYTICS */}
+        <TabsContent value="linktree" className="space-y-4">
+          <Suspense fallback={<div className="p-8 text-center text-sm text-muted-foreground">Loading Linktree Analytics...</div>}>
+            <OsLinktreeAnalytics />
+          </Suspense>
         </TabsContent>
 
         {/* AUDIT EXPLORER */}

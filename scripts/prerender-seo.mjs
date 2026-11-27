@@ -28,6 +28,9 @@ const CORE = {
   "/id-verification": ["UK Companies House ID Verification 2026 | Director & PSC Check — £20", "Official UK Companies House Identity Verification service under ECCTA 2023. Fast digital verification for UK & non-resident directors, PSCs, and officers for £20. Get your Companies House personal code in 1 hour."],
   "/about": ["About DigiFormation — Worldwide Business Setup Specialists", "Meet DigiFormation: practical company formation, compliance and digital business support for founders worldwide."],
   "/linktree": ["DigiFormation LTD | Official Links & Social Channels", "Connect with DigiFormation LTD on WhatsApp, Facebook, Instagram, YouTube, LinkedIn, X, GitHub, and verify our official UK Companies House registration (#16994903)."],
+  "/link-tree": ["DigiFormation LTD | Official Links & Social Channels", "Connect with DigiFormation LTD on WhatsApp, Facebook, Instagram, YouTube, LinkedIn, X, GitHub, and verify our official UK Companies House registration (#16994903)."],
+  "/links": ["DigiFormation LTD | Official Links & Social Channels", "Connect with DigiFormation LTD on WhatsApp, Facebook, Instagram, YouTube, LinkedIn, X, GitHub, and verify our official UK Companies House registration (#16994903)."],
+  "/bio": ["DigiFormation LTD | Official Links & Social Channels", "Connect with DigiFormation LTD on WhatsApp, Facebook, Instagram, YouTube, LinkedIn, X, GitHub, and verify our official UK Companies House registration (#16994903)."],
   "/contact": ["Contact DigiFormation — Talk to a Business Setup Specialist", "Contact DigiFormation for UK company formation, U.S. setup, compliance, banking guidance and website support."],
   "/packages": ["Company Formation Packages — DigiFormation", "Compare DigiFormation packages for UK LTD formation, U.S. LLC setup, compliance, banking guidance and digital services."],
   "/faq": ["Frequently Asked Questions — DigiFormation", "Answers about UK and U.S. company formation, identity verification, compliance, banking and digital services."],
@@ -206,7 +209,7 @@ function main() {
   const template = fs.readFileSync(path.join(DIST, "index.html"), "utf8");
   const blogs = parseBlogMetadata();
   const insights = parseInsightMetadata();
-  const paths = [...new Set([...sitemapPaths(), ...PRIVATE_PREFIXES])];
+  const paths = [...new Set([...sitemapPaths(), ...Object.keys(CORE), ...PRIVATE_PREFIXES])];
   for (const pathname of paths) writeRoute(pathname, buildHtml(template, pathname, getMetadata(pathname, blogs, insights)));
   console.log(`✓ prerendered ${paths.length} route shells (${blogs.size} blog metadata records, ${insights.size} insight records)`);
 }

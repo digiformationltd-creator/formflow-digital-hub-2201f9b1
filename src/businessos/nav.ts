@@ -1,7 +1,7 @@
 import {
   LayoutDashboard, Users, ShoppingBag, FileText,
   LifeBuoy, FolderOpen, Zap, Settings,
-  Building2, CalendarClock, Sparkles,
+  Building2, CalendarClock, Sparkles, Share2,
 } from "lucide-react";
 
 export type NavItem = {
@@ -36,9 +36,11 @@ export const NAV: NavItem[] = [
       { label: "Jobs",               to: "/admin/automation/jobs" },
       { label: "Workflows",          to: "/admin/automation/workflows" },
       { label: "Analytics",          to: "/admin/automation/analytics" },
+      { label: "Linktree Bio",       to: "/admin/linktree" },
     ],
   },
   { label: "Growth Intelligence", to: "/admin/attribution",     icon: Sparkles,        glow: "purple" },
+  { label: "Linktree Analytics",  to: "/admin/linktree",        icon: Share2,          glow: "cyan" },
   { label: "Support",             to: "/admin/support",         icon: LifeBuoy,        glow: "red" },
   {
     label: "Settings", to: "/admin/settings", icon: Settings, glow: "blue",

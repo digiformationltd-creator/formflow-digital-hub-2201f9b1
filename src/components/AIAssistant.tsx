@@ -195,7 +195,15 @@ const AIAssistant = () => {
 
 
   // Hide entirely on client portal / admin pages on mobile and on linktree (must be after all hooks)
-  const hideOnThisRoute = pathname.startsWith("/linktree") || (isMobile && (pathname.startsWith("/dashboard") || pathname.startsWith("/admin")));
+  const p = (pathname || "").toLowerCase();
+  const isLinktreeRoute =
+    p.startsWith("/linktree") ||
+    p.startsWith("/link-tree") ||
+    p.startsWith("/link_tree") ||
+    p.startsWith("/links") ||
+    p.startsWith("/bio") ||
+    p.startsWith("/tree");
+  const hideOnThisRoute = isLinktreeRoute || (isMobile && (pathname.startsWith("/dashboard") || pathname.startsWith("/admin")));
   if (hideOnThisRoute) return null;
 
   const send = async (text: string, opts: { hidden?: boolean } = {}) => {

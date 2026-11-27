@@ -32,6 +32,7 @@ const OsAICommandCenter = lazy(() => import("@/businessos/pages/OsAICommandCente
 const OsReminderCenter = lazy(() => import("@/businessos/pages/OsReminderCenter"));
 const OsHelpCenter = lazy(() => import("@/businessos/pages/OsHelpCenter"));
 const OsAnalytics = lazy(() => import("@/businessos/pages/OsAnalytics"));
+const OsLinktreeAnalytics = lazy(() => import("@/businessos/pages/OsLinktreeAnalytics"));
 const LegacyAdmin = lazy(() => import("@/pages/LegacyAdmin"));
 
 function RouteFallback() {
@@ -62,6 +63,9 @@ export default function Admin() {
           <Route path="orders" element={<OsOrders />} />
           <Route path="invoices" element={<OsInvoices />} />
           <Route path="attribution" element={<OsGrowthIntelligence />} />
+          <Route path="linktree" element={<OsLinktreeAnalytics />} />
+          <Route path="linktree-analytics" element={<OsLinktreeAnalytics />} />
+          <Route path="automation/linktree" element={<OsLinktreeAnalytics />} />
           <Route path="support" element={<OsSupport />} />
           <Route path="documents" element={<OsDocuments />} />
           <Route path="automation" element={<OsAutomation />} />

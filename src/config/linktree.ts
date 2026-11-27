@@ -76,7 +76,7 @@ export const LINKTREE_LINKS: LinktreeItem[] = [
     id: "facebook",
     title: "Facebook",
     subtitle: "DigiFormation Official Community & News",
-    url: "https://www.facebook.com/share/1D676UBQw5/",
+    url: "https://www.facebook.com/share/19qzynT67v/",
     icon: "facebook",
   },
   {

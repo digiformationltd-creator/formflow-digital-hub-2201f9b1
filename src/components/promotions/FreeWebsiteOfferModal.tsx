@@ -111,14 +111,21 @@ export const FreeWebsiteOfferModal: React.FC = () => {
   const [selectedServiceId, setSelectedServiceId] = useState<string>("uk-ltd");
   const [showTerms, setShowTerms] = useState(false);
 
-  // Check if current page is excluded (checkout, admin, auth)
+  // Check if current page is excluded (checkout, admin, auth, linktree)
   const isExcludedPage = useCallback((pathname: string) => {
+    const p = pathname.toLowerCase();
     return (
-      pathname.includes("/checkout") ||
-      pathname.startsWith("/auth") ||
-      pathname.startsWith("/admin") ||
-      pathname.startsWith("/dashboard") ||
-      pathname.startsWith("/reset-password")
+      p.includes("/checkout") ||
+      p.startsWith("/auth") ||
+      p.startsWith("/admin") ||
+      p.startsWith("/dashboard") ||
+      p.startsWith("/reset-password") ||
+      p.startsWith("/linktree") ||
+      p.startsWith("/link-tree") ||
+      p.startsWith("/link_tree") ||
+      p.startsWith("/links") ||
+      p.startsWith("/bio") ||
+      p.startsWith("/tree")
     );
   }, []);
 

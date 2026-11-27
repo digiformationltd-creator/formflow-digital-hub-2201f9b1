@@ -18,7 +18,18 @@ const buildMessage = (pathname: string): string => {
 
 const WhatsAppFloat = () => {
   const { pathname } = useLocation();
-  if (pathname.startsWith("/linktree") || pathname.startsWith("/admin")) return null;
+  const p = (pathname || "").toLowerCase();
+  if (
+    p.startsWith("/linktree") ||
+    p.startsWith("/link-tree") ||
+    p.startsWith("/link_tree") ||
+    p.startsWith("/links") ||
+    p.startsWith("/bio") ||
+    p.startsWith("/tree") ||
+    p.startsWith("/admin")
+  ) {
+    return null;
+  }
   const text = encodeURIComponent(buildMessage(pathname));
 
   return (
