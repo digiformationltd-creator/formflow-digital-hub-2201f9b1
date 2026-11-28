@@ -108,6 +108,31 @@
       "source": "/3d-interactive-animated-web",
       "destination": "/web-development",
       "permanent": true
+    },
+    {
+      "source": "/link",
+      "destination": "/linktree",
+      "permanent": true
+    },
+    {
+      "source": "/linkinbio",
+      "destination": "/linktree",
+      "permanent": true
+    },
+    {
+      "source": "/link-in-bio",
+      "destination": "/linktree",
+      "permanent": true
+    },
+    {
+      "source": "/social",
+      "destination": "/linktree",
+      "permanent": true
+    },
+    {
+      "source": "/socials",
+      "destination": "/linktree",
+      "permanent": true
     }
   ],
   "rewrites": [

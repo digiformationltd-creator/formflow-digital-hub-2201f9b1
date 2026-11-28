@@ -7,7 +7,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { recoverSession } from "@/lib/auth/session";
 import { toast } from "sonner";
 import { setNavDrawerOpen } from "@/lib/nav-drawer";
-import logo from "@/assets/digiformation-logo-official.webp";
+import logo from "@/assets/digiformation-logo-horizontal.webp";
 
 const topLinks = [
   { name: "Home", path: "/" },
@@ -115,8 +115,14 @@ const DigiNav = () => {
       <div className="container mx-auto mt-1 sm:mt-2 xl:mt-4 px-3 sm:px-4">
         <nav className="flex items-center justify-between gap-2 pl-1 sm:pl-2 pr-2 sm:pr-3 py-1.5 sm:py-2 xl:py-2.5">
           {/* Logo */}
-          <Link to="/" className="flex items-center shrink-0" aria-label="Digiformation home">
-            <img src={logo} alt="Digiformation Ltd logo — UK & US company formation, banking and payment gateway specialists" width="200" height="56" className="h-11 sm:h-12 xl:h-14 w-auto object-contain" />
+          <Link to="/" className="flex items-center shrink-0 group" aria-label="Digiformation home">
+            <img 
+              src={logo} 
+              alt="Digiformation Ltd logo — UK & US company formation, banking and payment gateway specialists" 
+              width="240" 
+              height="56" 
+              className="h-10 sm:h-11 xl:h-12 w-auto object-contain transition-transform group-hover:scale-[1.02]" 
+            />
           </Link>
 
           {/* Desktop links */}

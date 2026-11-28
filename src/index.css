@@ -96,39 +96,48 @@ body div:not(.text-on-light):not(.text-on-light *) {
   color: #fff;
 }
 
-/* Linktree White Card High-Contrast Text Rules */
+/* Linktree White Card High-Contrast Text Rules — 100% Bold Black Guarantee */
 .text-on-light,
-.text-on-light * {
-  color: inherit;
-}
-.linktree-card-title {
+.text-on-light *,
+.linktree-card,
+.linktree-card *,
+.linktree-card span,
+.linktree-card div,
+.linktree-card p {
   color: #000000 !important;
 }
-.linktree-card-subtitle {
-  color: #0f172a !important;
+.linktree-card-title,
+span.linktree-card-title {
+  color: #000000 !important;
+  font-weight: 800 !important;
 }
-.linktree-card-badge {
+.linktree-card-subtitle,
+span.linktree-card-subtitle {
+  color: #000000 !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+}
+.linktree-card-badge,
+span.linktree-card-badge {
   color: #000000 !important;
   background-color: #ffffff !important;
-  border-color: #cbd5e1 !important;
+  border: 1px solid #000000 !important;
+  font-weight: 900 !important;
 }
-.linktree-card-arrow {
-  color: #334155 !important;
-}
-.group:hover .linktree-card-title {
+.linktree-card-arrow,
+.linktree-card-arrow svg {
   color: #000000 !important;
+  stroke: #000000 !important;
 }
-.group:hover .linktree-card-subtitle {
-  color: #000000 !important;
-}
+.group:hover .linktree-card-title,
+.group:hover .linktree-card-subtitle,
 .group:hover .linktree-card-badge {
   color: #000000 !important;
-  background-color: #ffffff !important;
-  border-color: #94a3b8 !important;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15) !important;
 }
-.group:hover .linktree-card-arrow {
-  color: #ffffff !important;
+.group:hover .linktree-card-arrow,
+.group:hover .linktree-card-arrow svg {
+  color: #000000 !important;
+  stroke: #000000 !important;
 }
 .bg-gradient-brand,
 .bg-primary,

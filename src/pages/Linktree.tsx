@@ -111,11 +111,11 @@ export default function Linktree() {
   const [copied, setCopied] = useState(false);
   const [activeAvatar, setActiveAvatar] = useState<"logo" | "founder">("logo");
 
-  // Auto-alternate profile picture every 30 seconds (30s Logo ↔ 30s Muhammad Haroon)
+  // Auto-alternate profile picture every 5 seconds (5s Logo ↔ 5s Muhammad Haroon)
   useEffect(() => {
     const timer = setInterval(() => {
       setActiveAvatar((prev) => (prev === "logo" ? "founder" : "logo"));
-    }, 30000);
+    }, 5000);
     return () => clearInterval(timer);
   }, []);
 
@@ -212,8 +212,8 @@ export default function Linktree() {
               onClick={toggleAvatar}
               title={
                 activeAvatar === "logo"
-                  ? "Showing DigiFormation Logo (Auto-switches to Muhammad Haroon every 30s • Click to toggle)"
-                  : "Showing Muhammad Haroon — Founder & Director (Auto-switches to Logo every 30s • Click to toggle)"
+                  ? "Showing DigiFormation Logo (Auto-switches to Muhammad Haroon every 5s • Click to toggle)"
+                  : "Showing Muhammad Haroon — Founder & Director (Auto-switches to Logo every 5s • Click to toggle)"
               }
               className="relative w-28 h-28 sm:w-32 sm:h-32 rounded-full p-[3px] bg-gradient-to-b from-white/40 via-white/15 to-transparent shadow-[0_16px_36px_rgba(0,0,0,0.85),inset_0_1.5px_2px_rgba(255,255,255,0.5)] cursor-pointer focus:outline-none focus:ring-2 focus:ring-sky-400/50 block group-hover:scale-[1.03] active:scale-95 transition-transform duration-300"
             >
@@ -268,12 +268,12 @@ export default function Linktree() {
               </div>
             </button>
 
-            {/* Subtle 30s Cycle Indicator Dots */}
+            {/* Subtle 5s Cycle Indicator Dots */}
             <div className="flex items-center justify-center gap-1.5 mt-2.5 z-20">
               <button
                 type="button"
                 onClick={() => setActiveAvatar("logo")}
-                title="DigiFormation Logo (30s)"
+                title="DigiFormation Logo (5s)"
                 className={`h-1.5 rounded-full transition-all duration-300 ${
                   activeAvatar === "logo"
                     ? "w-5 bg-sky-400 shadow-[0_0_8px_rgba(56,189,248,0.8)]"
@@ -284,7 +284,7 @@ export default function Linktree() {
               <button
                 type="button"
                 onClick={() => setActiveAvatar("founder")}
-                title="Muhammad Haroon — Founder (30s)"
+                title="Muhammad Haroon — Founder (5s)"
                 className={`h-1.5 rounded-full transition-all duration-300 ${
                   activeAvatar === "founder"
                     ? "w-5 bg-sky-400 shadow-[0_0_8px_rgba(56,189,248,0.8)]"
@@ -318,12 +318,13 @@ export default function Linktree() {
               href={LINKTREE_PROFILE.registrationUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-slate-900/90 border border-amber-500/30 hover:border-amber-400/60 text-xs font-semibold text-slate-200 hover:text-white transition-all shadow-inner group"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-slate-300 hover:border-slate-400 text-xs font-bold text-black transition-all shadow-sm group"
+              style={{ color: "#000000", backgroundColor: "#ffffff" }}
             >
-              <ShieldCheck className="w-4 h-4 text-amber-400 group-hover:scale-110 transition-transform" />
-              <span>UK Registered #{LINKTREE_PROFILE.registrationNumber}</span>
-              <span className="text-slate-600">•</span>
-              <span className="text-amber-300 group-hover:underline">Verify on GOV.UK</span>
+              <ShieldCheck className="w-4 h-4 text-emerald-600 group-hover:scale-110 transition-transform" />
+              <span className="text-black font-bold" style={{ color: "#000000" }}>UK Registered #{LINKTREE_PROFILE.registrationNumber}</span>
+              <span className="text-slate-400">•</span>
+              <span className="text-black font-bold group-hover:underline" style={{ color: "#000000" }}>Verify on GOV.UK</span>
             </a>
 
             <a
@@ -337,10 +338,11 @@ export default function Linktree() {
                 url: "https://wa.me/923164467464",
                 icon: "whatsapp",
               })}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-950/60 border border-emerald-500/30 hover:border-emerald-400/60 text-xs font-semibold text-emerald-300 hover:text-white transition-all shadow-sm"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-emerald-500/50 hover:border-emerald-600 text-xs font-bold text-black transition-all shadow-sm group"
+              style={{ color: "#000000", backgroundColor: "#ffffff" }}
             >
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>Direct WhatsApp</span>
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="text-black font-bold" style={{ color: "#000000" }}>Direct WhatsApp</span>
             </a>
           </div>
         </header>
@@ -357,15 +359,13 @@ export default function Linktree() {
                 target={item.url.startsWith("mailto:") ? undefined : "_blank"}
                 rel={item.url.startsWith("mailto:") ? undefined : "noopener noreferrer"}
                 onClick={() => trackLinktreeClick(item)}
-                className={`group relative flex items-center justify-between p-3.5 sm:p-4 rounded-2xl transition-all duration-300 bg-gradient-to-b from-[#ECEFF2] via-[#DFE3E8] to-[#CDD3DA] border text-on-light linktree-card ${
+                className={`group relative flex items-center justify-between p-3.5 sm:p-4 rounded-2xl transition-all duration-300 bg-white border text-on-light linktree-card ${
                   item.highlight
-                    ? "border-sky-400 ring-2 ring-sky-400/40 shadow-[0_12px_28px_-3px_rgba(14,165,233,0.35),inset_0_1.5px_2px_rgba(255,255,255,0.9),inset_0_-1.5px_2px_rgba(0,0,0,0.1)]"
-                    : "border-slate-300/80 shadow-[0_8px_24px_-4px_rgba(0,0,0,0.35),inset_0_1.5px_2px_rgba(255,255,255,0.85),inset_0_-1px_2px_rgba(0,0,0,0.08)]"
+                    ? "border-sky-400 ring-2 ring-sky-400/50 shadow-[0_12px_28px_-3px_rgba(14,165,233,0.3),0_2px_6px_rgba(0,0,0,0.08)]"
+                    : "border-slate-200/90 shadow-[0_8px_24px_-4px_rgba(0,0,0,0.35),0_2px_6px_rgba(0,0,0,0.08)]"
                 } ${theme.borderHover} ${theme.shadowHover} hover:scale-[1.02] hover:-translate-y-1 active:scale-[0.985]`}
+                style={{ backgroundColor: "#ffffff" }}
               >
-                {/* Metallic Chrome Top Specular Highlight */}
-                <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-white to-transparent rounded-t-2xl pointer-events-none opacity-90" />
-
                 {/* Left Side: 3D Platform Icon + Title + Description */}
                 <div className="flex items-center gap-3.5 min-w-0 pr-2">
                   <PlatformIcon3D icon={item.icon} size={48} />
@@ -373,18 +373,18 @@ export default function Linktree() {
                   <div className="flex flex-col min-w-0 text-left">
                     <div className="flex items-center gap-2 flex-wrap">
                       <span
-                        className="linktree-card-title text-[15px] sm:text-base font-extrabold tracking-tight transition-colors"
+                        className="linktree-card-title text-[15px] sm:text-base font-extrabold tracking-tight transition-colors text-black"
                         style={{ color: "#000000" }}
                       >
                         {item.title}
                       </span>
                       {item.badge && (
                         <span
-                          className="linktree-card-badge inline-flex items-center text-[10px] sm:text-[10.5px] font-black uppercase px-2.5 py-0.5 rounded-md border border-slate-300 bg-white shadow-[0_1px_2px_rgba(0,0,0,0.08)] tracking-wider shrink-0"
+                          className="linktree-card-badge inline-flex items-center text-[10px] sm:text-[10.5px] font-black uppercase px-2.5 py-0.5 rounded-md border border-black bg-white shadow-xs tracking-wider shrink-0 text-black"
                           style={{
                             color: "#000000",
                             backgroundColor: "#ffffff",
-                            borderColor: "#cbd5e1",
+                            borderColor: "#000000",
                           }}
                         >
                           {item.badge}
@@ -392,8 +392,8 @@ export default function Linktree() {
                       )}
                     </div>
                     <span
-                      className="linktree-card-subtitle text-xs sm:text-[13px] font-semibold transition-colors truncate"
-                      style={{ color: "#0f172a" }}
+                      className="linktree-card-subtitle text-xs sm:text-[13px] font-bold transition-colors truncate text-black"
+                      style={{ color: "#000000" }}
                     >
                       {item.subtitle}
                     </span>
@@ -402,10 +402,10 @@ export default function Linktree() {
 
                 {/* Right Side: Distinct Circular Navigation Action */}
                 <div
-                  className={`shrink-0 w-8 h-8 rounded-full bg-slate-100 border border-slate-200/90 flex items-center justify-center transition-all duration-300 ${theme.arrowHover} group-hover:scale-105 shadow-sm linktree-card-arrow`}
-                  style={{ color: "#334155" }}
+                  className={`shrink-0 w-8 h-8 rounded-full bg-slate-100 border border-slate-300 flex items-center justify-center transition-all duration-300 ${theme.arrowHover} group-hover:scale-105 shadow-sm linktree-card-arrow text-black`}
+                  style={{ color: "#000000" }}
                 >
-                  <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-300" />
+                  <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-300 text-black" style={{ color: "#000000" }} />
                 </div>
               </a>
             );

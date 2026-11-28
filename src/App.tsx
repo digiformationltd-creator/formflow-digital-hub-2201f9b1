@@ -1,6 +1,6 @@
 import { lazy, Suspense } from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Route, Routes, Navigate, useLocation } from "react-router-dom";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -60,12 +60,30 @@ const Linktree = lazy(() => import("./pages/Linktree"));
 
 const queryClient = new QueryClient();
 
+const NormalizePathRedirect = () => {
+  const location = useLocation();
+  const pathname = location.pathname;
+
+  // 1. If path contains uppercase letters (e.g. /Linktree, /Links, /Bio), normalize to lowercase
+  if (/[A-Z]/.test(pathname)) {
+    return <Navigate to={pathname.toLowerCase() + location.search + location.hash} replace />;
+  }
+
+  // 2. If path has trailing slash and isn't root "/", normalize by stripping trailing slash
+  if (pathname.length > 1 && pathname.endsWith("/")) {
+    return <Navigate to={pathname.slice(0, -1) + location.search + location.hash} replace />;
+  }
+
+  return null;
+};
+
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
       <Toaster />
       <Sonner />
       <BrowserRouter>
+        <NormalizePathRedirect />
         <ScrollToTop />
         <RecoveryRedirect />
         <AttributionTracker />
@@ -159,6 +177,8 @@ const App = () => (
           <Route path="/admin/*" element={<Admin />} />
 
           <Route path="/checkout" element={<Checkout />} />
+          <Route path="/link" element={<Linktree />} />
+          <Route path="/link/*" element={<Linktree />} />
           <Route path="/linktree" element={<Linktree />} />
           <Route path="/linktree/*" element={<Linktree />} />
           <Route path="/link-tree" element={<Linktree />} />
@@ -172,6 +192,11 @@ const App = () => (
           <Route path="/tree" element={<Linktree />} />
           <Route path="/tree/*" element={<Linktree />} />
           <Route path="/digiformationltd" element={<Linktree />} />
+          <Route path="/linkinbio" element={<Linktree />} />
+          <Route path="/link-in-bio" element={<Linktree />} />
+          <Route path="/social" element={<Linktree />} />
+          <Route path="/socials" element={<Linktree />} />
+          <Route path="/connect" element={<Linktree />} />
           <Route path="/unsubscribe" element={<Unsubscribe />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
