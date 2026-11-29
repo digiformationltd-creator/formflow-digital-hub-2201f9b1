@@ -96,29 +96,23 @@ body div:not(.text-on-light):not(.text-on-light *) {
   color: #fff;
 }
 
-/* Linktree White Card High-Contrast Text Rules — 100% Bold Black Guarantee */
-.text-on-light,
-.text-on-light *,
-.linktree-card,
-.linktree-card *,
-.linktree-card span,
-.linktree-card div,
-.linktree-card p {
-  color: #000000 !important;
-}
+/* Linktree White Card High-Contrast Text Rules — Explicitly Targeted */
 .linktree-card-title,
-span.linktree-card-title {
+span.linktree-card-title,
+.linktree-card .linktree-card-title {
   color: #000000 !important;
   font-weight: 800 !important;
 }
 .linktree-card-subtitle,
-span.linktree-card-subtitle {
+span.linktree-card-subtitle,
+.linktree-card .linktree-card-subtitle {
   color: #000000 !important;
   font-weight: 700 !important;
   opacity: 1 !important;
 }
 .linktree-card-badge,
-span.linktree-card-badge {
+span.linktree-card-badge,
+.linktree-card .linktree-card-badge {
   color: #000000 !important;
   background-color: #ffffff !important;
   border: 1px solid #000000 !important;
@@ -138,6 +132,36 @@ span.linktree-card-badge {
 .group:hover .linktree-card-arrow svg {
   color: #000000 !important;
   stroke: #000000 !important;
+}
+
+/* Linktree Top Quick Action Pills */
+.linktree-top-pill,
+.linktree-top-pill span {
+  color: #000000 !important;
+}
+
+/* Platform 3D Icon Immunity — Keep authentic white and brand colors */
+.platform-icon-3d,
+.platform-icon-3d *,
+.platform-icon-3d div,
+.platform-icon-3d span {
+  /* Prevent text rules from overriding 3D icon styling */
+}
+.platform-icon-3d svg.text-white,
+.platform-icon-3d svg.text-white path,
+.platform-icon-3d svg.text-white rect {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+}
+.platform-icon-3d svg.text-white[stroke="currentColor"] {
+  stroke: #ffffff !important;
+}
+.platform-icon-3d svg.text-sky-300,
+.platform-icon-3d svg.text-sky-300 path,
+.platform-icon-3d svg.text-sky-300 circle,
+.platform-icon-3d svg.text-sky-300 line {
+  color: #7dd3fc !important;
+  stroke: #7dd3fc !important;
 }
 .bg-gradient-brand,
 .bg-primary,

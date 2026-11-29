@@ -318,7 +318,7 @@ export default function Linktree() {
               href={LINKTREE_PROFILE.registrationUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-slate-300 hover:border-slate-400 text-xs font-bold text-black transition-all shadow-sm group"
+              className="linktree-top-pill text-on-light inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-slate-300 hover:border-slate-400 text-xs font-bold text-black transition-all shadow-sm group"
               style={{ color: "#000000", backgroundColor: "#ffffff" }}
             >
               <ShieldCheck className="w-4 h-4 text-emerald-600 group-hover:scale-110 transition-transform" />
@@ -338,7 +338,7 @@ export default function Linktree() {
                 url: "https://wa.me/923164467464",
                 icon: "whatsapp",
               })}
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-emerald-500/50 hover:border-emerald-600 text-xs font-bold text-black transition-all shadow-sm group"
+              className="linktree-top-pill text-on-light inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-emerald-500/50 hover:border-emerald-600 text-xs font-bold text-black transition-all shadow-sm group"
               style={{ color: "#000000", backgroundColor: "#ffffff" }}
             >
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
