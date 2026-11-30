@@ -141,19 +141,22 @@ span.linktree-card-badge,
 }
 
 /* Platform 3D Icon Immunity — Keep authentic white and brand colors */
-.platform-icon-3d,
-.platform-icon-3d *,
-.platform-icon-3d div,
-.platform-icon-3d span {
-  /* Prevent text rules from overriding 3D icon styling */
-}
-.platform-icon-3d svg.text-white,
-.platform-icon-3d svg.text-white path,
-.platform-icon-3d svg.text-white rect {
+.platform-icon-3d svg.text-white {
   color: #ffffff !important;
+}
+.platform-icon-3d svg[fill="currentColor"].text-white,
+.platform-icon-3d svg[fill="currentColor"].text-white path,
+.platform-icon-3d svg[fill="currentColor"].text-white rect,
+.platform-icon-3d svg[fill="currentColor"].text-white circle {
   fill: #ffffff !important;
 }
-.platform-icon-3d svg.text-white[stroke="currentColor"] {
+.platform-icon-3d svg[fill="none"].text-white,
+.platform-icon-3d svg[fill="none"].text-white path,
+.platform-icon-3d svg[fill="none"].text-white rect,
+.platform-icon-3d svg[fill="none"].text-white polyline,
+.platform-icon-3d svg[fill="none"].text-white line,
+.platform-icon-3d svg[fill="none"].text-white circle {
+  fill: none !important;
   stroke: #ffffff !important;
 }
 .platform-icon-3d svg.text-sky-300,
@@ -162,6 +165,7 @@ span.linktree-card-badge,
 .platform-icon-3d svg.text-sky-300 line {
   color: #7dd3fc !important;
   stroke: #7dd3fc !important;
+  fill: none !important;
 }
 .bg-gradient-brand,
 .bg-primary,

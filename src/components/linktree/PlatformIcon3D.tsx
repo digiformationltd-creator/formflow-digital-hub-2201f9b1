@@ -176,9 +176,13 @@ export const PlatformIcon3D: React.FC<PlatformIcon3DProps> = ({
           border: "border-sky-300/40",
           innerGlow: "from-white/35 via-transparent to-transparent",
           svg: (
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-[22px] h-[22px] text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.4)]" style={{ color: "#ffffff", stroke: "#ffffff" }}>
-              <rect width="20" height="16" x="2" y="4" rx="2" />
-              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            <svg viewBox="0 0 24 24" fill="currentColor" className="w-[24px] h-[24px] text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.4)]" style={{ color: "#ffffff", fill: "#ffffff" }}>
+              {/* Classic Mailbox Front Arch Door with Mail Slot Cutout */}
+              <path d="M6.25 6.5C3.9 6.5 2 8.4 2 10.75V16.75A1.25 1.25 0 0 0 3.25 18H9.25A1.25 1.25 0 0 0 10.5 16.75V10.75C10.5 8.4 8.6 6.5 6.25 6.5ZM4.75 11.25A0.75 0.75 0 0 1 5.5 10.5H7A0.75 0.75 0 0 1 7.75 11.25A0.75 0.75 0 0 1 7 12H5.5A0.75 0.75 0 0 1 4.75 11.25Z" />
+              {/* Main Mailbox Body & Raised Postal Flag */}
+              <path d="M9.6 6.5C11.05 7.5 12 9.15 12 11V18H20.75A1.25 1.25 0 0 0 22 16.75V10.75C22 8.4 20.1 6.5 17.75 6.5H17.25V5.25H19.5A0.75 0.75 0 0 0 20.25 4.5V3.25A0.75 0.75 0 0 0 19.5 2.5H15.75V6.5H9.6Z" />
+              {/* Mailbox Support Post */}
+              <path d="M10.75 19H13.25V21.5A0.5 0.5 0 0 1 12.75 22H11.25A0.5 0.5 0 0 1 10.75 21.5V19Z" />
             </svg>
           ),
         };
