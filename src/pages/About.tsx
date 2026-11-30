@@ -69,7 +69,7 @@ const pillars = [
     icon: Laptop,
     title: "High-Performance Web Development",
     href: "/web-development",
-    desc: "Modern React and headless CMS website development with transparent tiered pricing (£30 Basic to £180 Advanced e-commerce).",
+    desc: "Modern React 3D, business management systems, and e-commerce website development with transparent GBP packages (£42 Basic to £150 E-Commerce).",
   },
   {
     icon: Layers,

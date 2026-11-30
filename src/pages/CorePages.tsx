@@ -467,6 +467,7 @@ export const Contact = () => {
 type DetailPkg = {
   name: string;
   price: string;
+  recurringNote?: string;
   badge?: string;
   note?: string;
   tone: string;
@@ -783,25 +784,25 @@ const bankingPackages: DetailPkg[] = bankingProviders.map((b, i) => ({
 const webDevPackages: DetailPkg[] = [
   {
     name: "React Basic 3D",
-    price: "£20",
+    price: "£42",
     note: "3D Website Package",
     tone: "from-emerald-500/20 to-emerald-500/5",
     ring: "ring-emerald-500/40",
     link: "/checkout?service=web-react-basic",
     features: [
-      "4-page React 3D website (Home, About, Services, Contact)",
-      "2 Animated 3D Visual Scenes (Three.js & WebGL)",
-      "Basic logo design with 1 revision",
-      "Mobile-responsive 3D design (60+ FPS)",
+      "4-page React 3D website",
+      "2 Animations / 3D Visual Scenes (Three.js & WebGL)",
+      "Basic logo design",
+      "Mobile-responsive 3D design (60 FPS)",
+      "Domain included (.com or .pk)",
       "Basic contact form",
       "Social media links integration",
-      "Free edge hosting setup (Netlify/Vercel)",
-      "14 days post-launch support",
+      "Free hosting on Vercel",
     ],
   },
   {
     name: "React Standard 3D",
-    price: "£30",
+    price: "£64",
     badge: "Most Popular",
     note: "3D Multi-Page Package",
     tone: "from-sky-500/25 to-sky-500/5",
@@ -809,45 +810,92 @@ const webDevPackages: DetailPkg[] = [
     link: "/checkout?service=web-react-standard",
     features: [
       "6-page React 3D website",
-      "4 Animated 3D Visual Scenes (Three.js & WebGL)",
-      "Smooth scroll-driven 3D animations (Framer Motion)",
-      "Enhanced logo design (2 concepts, 3 revisions)",
-      "Professional color scheme and typography",
-      "Newsletter signup form",
-      "Interactive 3D product or portfolio showcase",
-      "Google Analytics integration",
-      "Basic SEO optimization with meta tags",
-      "Advanced contact form with validation",
-      "SSL certificate setup + Premium hosting setup",
-      "30 days post-launch support, minor updates",
+      "4 Animated 3D visual scenes (Three.js & WebGL)",
+      "Smooth scroll-driven 3D experience",
+      "2 logo concepts",
+      "Professional color scheme & typography",
+      "SEO + AEO + GEO optimization",
+      "Domain included (.com or .pk)",
+      "Advanced contact form",
+      "Vercel hosting",
+      "5 blog posts (SEO optimized)",
+      "15 days post-launch support",
     ],
   },
   {
     name: "React Premium 3D",
-    price: "£50",
-    note: "3D Enterprise Package",
+    price: "£99",
+    note: "Next-Gen Website Package",
     tone: "from-amber-400/25 to-amber-400/5",
     ring: "ring-amber-400/60",
     link: "/checkout?service=web-react-premium",
     features: [
-      "10-page React 3D website",
-      "6 Animated 3D Visual Scenes & Custom WebGL Shaders",
-      "Advanced scroll-driven 3D spatial storytelling",
-      "Comprehensive logo package (3 concepts, unlimited revisions)",
-      "Complete brand style guide",
-      "CMS integration for easy content updates",
-      "Full blog functionality with categories and tags",
-      "Booking/appointment system integration",
-      "Customer testimonials section with 3D carousel",
-      "FAQ section with accordion + Social media integration",
-      "Third-party integrations (Mailchimp, Google Maps, social feeds)",
-      "Advanced SEO, schema markup and sitemap",
-      "Performance optimization (60+ FPS) + 60 days post-launch support",
+      "Includes everything in Basic & Standard packages",
+      "Domain included (.com or .pk)",
+      "Google Maps setup & integration",
+      "Google Analytics setup (website traffic & performance)",
+      "Google Business Profile setup",
+      "Social media accounts setup (Instagram, Facebook & YouTube)",
+      "10 social media posts + short videos (theme-based for IG, FB & YouTube)",
+      "10 blog posts (SEO based)",
+      "Vercel hosting",
+      "30 days post-launch support",
+    ],
+  },
+  {
+    name: "React Diamond 3D",
+    price: "£138",
+    note: "Complete Digital Business Package",
+    tone: "from-yellow-500/25 to-amber-500/5",
+    ring: "ring-yellow-400/60",
+    link: "/checkout?service=web-react-diamond",
+    features: [
+      "Includes everything in Premium package",
+      "Branded Mobile App (Android APK) — connected with your website",
+      "Admin Panel / Management System (orders, customers, inventory, bookings & operations)",
+      "Real-time tracking & status management (orders, jobs, deliveries & activities)",
+      "Domain included (.com or .pk)",
+      "Google Maps setup & integration",
+      "Google Analytics setup (website & app tracking)",
+      "Google Business Profile setup",
+      "Social media accounts setup (Instagram, Facebook & YouTube)",
+      "10 social media posts (one-time setup)",
+      "1 short video (Reel size, one-time)",
+      "10 blog posts (SEO based)",
+      "Vercel hosting",
+      "30 days post-launch support",
+    ],
+  },
+  {
+    name: "React Platinum 3D",
+    price: "£138",
+    recurringNote: "+ £55/month Management & Software Support",
+    badge: "Enterprise",
+    note: "Enterprise Business Package",
+    tone: "from-purple-500/25 to-violet-500/5",
+    ring: "ring-purple-400/60",
+    link: "/checkout?service=web-react-platinum",
+    features: [
+      "Everything in Diamond package",
+      "Business Tracking Software (Desktop / PC — inventory, orders, employees, customers & operations)",
+      "AI-Driven Reports & Analytics (auto reports, insights, performance & growth suggestions)",
+      "Complete Business Management (inventory, employee, sales & purchases)",
+      "Branded Mobile App (Android APK) — connected with website & management system",
+      "Admin Panel (Full Control — orders, bookings, inventory & customer management)",
+      "Domain included (.com or .pk)",
+      "Google Maps setup & integration",
+      "Google Analytics setup (website & app tracking)",
+      "Google Business Profile setup",
+      "Social media accounts setup (Instagram, Facebook & YouTube)",
+      "10 social media posts + short videos (theme-based for IG, FB & YouTube)",
+      "10 blog posts (SEO based)",
+      "Vercel hosting",
+      "30 days post-launch support",
     ],
   },
   {
     name: "Basic E-Commerce React 3D",
-    price: "£90",
+    price: "£150",
     note: "3D E-Commerce Package",
     tone: "from-fuchsia-500/25 to-fuchsia-500/5",
     ring: "ring-fuchsia-400/60",
@@ -1020,9 +1068,9 @@ const pricingSections: PricingSection[] = [
   {
     title: "Business Website Development",
     tag: "Web Development",
-    intro: "Fixed-price 3D React website and e-commerce packages built with Three.js, WebGL and interactive scenes.",
+    intro: "Fixed-price 3D React websites, business management systems, mobile apps and e-commerce packages.",
     packages: webDevPackages,
-    cols: 4,
+    cols: 3,
   },
   {
     title: "Software & AI Agents",
@@ -1061,6 +1109,11 @@ const PackageCard = ({ p }: { p: DetailPkg }) => {
       <h3 className="text-xl font-bold mb-2 leading-snug">{p.name}</h3>
       <div className="mb-1 text-[10px] opacity-70 uppercase tracking-widest">Starting from</div>
       <div className="text-4xl font-bold text-gradient mb-1">{p.price}</div>
+      {p.recurringNote && (
+        <div className="mt-1 mb-1.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-purple-500/15 border border-purple-400/40 text-[11px] font-bold text-purple-300 tracking-wide w-fit">
+          {p.recurringNote}
+        </div>
+      )}
       {isEligible && (
         <div className="mt-1 mb-1.5 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-[10px] font-bold text-emerald-400 tracking-wide w-fit">
           <Sparkles className="w-3 h-3 text-emerald-400" />
@@ -1759,7 +1812,7 @@ export const WebDevelopment = () => {
               Pick the package that fits — custom 3D React websites & e-commerce with interactive WebGL scenes. Fixed prices, no hidden fees.
             </p>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {webDevPackages.map((p) => (
               <PackageCard key={p.name + p.price} p={p} />
             ))}
