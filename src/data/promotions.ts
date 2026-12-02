@@ -46,10 +46,10 @@ export const FREE_WEBSITE_PROMO: PromotionConfig = {
       {
         heading: "1. Eligible Packages",
         details: [
-          "UK Limited Company Formation: Silver (£160), Gold (£170), and Platinum (£190) packages include a complimentary 4-page business website (Domain Not Included) + 30-Day DigiBusiness Software Free Trial.",
-          "USA LLC Formation: Silver ($299) and Gold ($499) packages include a complimentary 4-page business website (Domain Not Included) + 30-Day DigiBusiness Software Free Trial.",
-          "Banking & Payment Solutions: Eligible business accounts and payment gateways (Stripe, Wise, Tide, Airwallex, Wirex, PhotonPay, Payoneer, WorldFirst) include a complimentary 4-page business website (Domain Not Included) + 30-Day DigiBusiness Software Free Trial.",
-          "Universal Bonus: The 30-Day DigiBusiness Software Free Trial is complimentary across ALL company formation, banking, and business service packages on DigiFormation.",
+          "UK Limited Company Formation: Silver (£160), Gold (£170), and Platinum (£190) packages include a complimentary 4-page business website (Domain Not Included) + 30-Day Digi Biz OS Free Trial.",
+          "USA LLC Formation: Silver ($299) and Gold ($499) packages include a complimentary 4-page business website (Domain Not Included) + 30-Day Digi Biz OS Free Trial.",
+          "Banking & Payment Solutions: Eligible business accounts and payment gateways (Stripe, Wise, Tide, Airwallex, Wirex, PhotonPay, Payoneer, WorldFirst) include a complimentary 4-page business website (Domain Not Included) + 30-Day Digi Biz OS Free Trial.",
+          "Universal Bonus: The 30-Day Digi Biz OS Free Trial is complimentary across ALL company formation, banking, and business service packages on DigiFormation.",
         ],
       },
       {
@@ -117,9 +117,9 @@ export const FREE_WEBSITE_PROMO: PromotionConfig = {
         ],
       },
       {
-        heading: "10. 30-Day DigiBusiness Software Complimentary Trial",
+        heading: "10. 30-Day Digi Biz OS Complimentary Trial",
         details: [
-          "Complimentary 30-day full desktop license key for DigiBusiness Software (Digi Biz OS Gen 2).",
+          "Complimentary 30-day full desktop license key for Digi Biz OS (Gen 2).",
           "Includes all 12 local AI engines, voice AI navigation, CRM, document vault, and automation tools.",
           "100% risk-free: no credit card required, zero automatic billing at the end of 30 days.",
           "Delivery via WhatsApp / email upon order verification.",
@@ -131,9 +131,9 @@ export const FREE_WEBSITE_PROMO: PromotionConfig = {
 
 export const SOFTWARE_TRIAL_PROMO = {
   id: "digibiz-software-trial-30d",
-  name: "30-Day DigiBusiness Software Free Trial",
-  badgeText: "FREE: 30-DAY DIGIBUSINESS SOFTWARE TRIAL",
-  description: "30-Day complimentary license key for DigiBusiness Software (Digi Biz OS Gen 2) with 12 AI engines included (£0.00).",
+  name: "30-Day Digi Biz OS Free Trial",
+  badgeText: "FREE: 30-DAY DIGI BIZ OS TRIAL",
+  description: "30-Day complimentary license key for Digi Biz OS (Gen 2) with 12 AI engines included (£0.00).",
   days: 30,
   isUniversal: true,
 } as const;

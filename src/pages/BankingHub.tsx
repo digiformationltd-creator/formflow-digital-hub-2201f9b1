@@ -156,7 +156,7 @@ const BankingHub = () => {
                 )}
                 <div className="mt-1.5 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-[10px] font-bold text-cyan-400 tracking-wide w-fit">
                   <Sparkles className="w-3 h-3 text-cyan-400" />
-                  FREE: 30-DAY DIGIBUSINESS SOFTWARE TRIAL
+                  FREE: 30-DAY DIGI BIZ OS TRIAL
                 </div>
 
                 <div className="mt-6 flex flex-col gap-2">

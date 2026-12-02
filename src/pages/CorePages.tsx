@@ -502,7 +502,7 @@ const ukLtdPackages: DetailPkg[] = [
       "Digital Copy of All Documents (PDF)",
       "Digital Shares Certificate",
       "ID Verification (Personal Code in 1 Hour)",
-      "FREE: 30-Day DigiBusiness Software Free Trial",
+      "FREE: 30-Day Digi Biz OS Free Trial",
       "12/6 Phone & WhatsApp Support",
     ],
   },
@@ -524,7 +524,7 @@ const ukLtdPackages: DetailPkg[] = [
       "Digital Shares Certificate",
       "ID Verification (Personal Code in 1 Hour)",
       "FREE: 4-Page Business Website (Domain Not Included)",
-      "FREE: 30-Day DigiBusiness Software Free Trial",
+      "FREE: 30-Day Digi Biz OS Free Trial",
     ],
   },
   {
@@ -545,7 +545,7 @@ const ukLtdPackages: DetailPkg[] = [
       "ID Verification (Personal Code in 1 Hour)",
       "Director Service Address",
       "FREE: 4-Page Business Website (Domain Not Included)",
-      "FREE: 30-Day DigiBusiness Software Free Trial",
+      "FREE: 30-Day Digi Biz OS Free Trial",
     ],
   },
   {
@@ -566,7 +566,7 @@ const ukLtdPackages: DetailPkg[] = [
       "ID Verification (Personal Code in 1 Hour)",
       "Director Service Address",
       "FREE: 4-Page Business Website (Domain Not Included)",
-      "FREE: 30-Day DigiBusiness Software Free Trial",
+      "FREE: 30-Day Digi Biz OS Free Trial",
     ],
   },
 ];
@@ -587,7 +587,7 @@ const usaLlcPackages: DetailPkg[] = [
       "Employer Identification Number (EIN)",
       "Digital Company Documents (PDF)",
       "Certificate of Formation (Digital)",
-      "FREE: 30-Day DigiBusiness Software Free Trial",
+      "FREE: 30-Day Digi Biz OS Free Trial",
       "24/7 Support",
     ],
   },
@@ -606,7 +606,7 @@ const usaLlcPackages: DetailPkg[] = [
       "Digital Company Documents (PDF)",
       "Certificate of Formation (Digital)",
       "FREE: 4-Page Business Website (Domain Not Included)",
-      "FREE: 30-Day DigiBusiness Software Free Trial",
+      "FREE: 30-Day Digi Biz OS Free Trial",
       "24/7 Support",
     ],
   },
@@ -625,7 +625,7 @@ const usaLlcPackages: DetailPkg[] = [
       "Digital Company Documents (PDF)",
       "Certificate of Formation (Digital)",
       "FREE: 4-Page Business Website (Domain Not Included)",
-      "FREE: 30-Day DigiBusiness Software Free Trial",
+      "FREE: 30-Day Digi Biz OS Free Trial",
       "24/7 Support",
     ],
   },
@@ -1123,7 +1123,7 @@ const PackageCard = ({ p }: { p: DetailPkg }) => {
       {isTrialEligible && (
         <div className="mt-1 mb-2 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-[10px] font-bold text-cyan-400 tracking-wide w-fit">
           <Sparkles className="w-3 h-3 text-cyan-400" />
-          FREE: 30-DAY DIGIBUSINESS SOFTWARE TRIAL
+          FREE: 30-DAY DIGI BIZ OS TRIAL
         </div>
       )}
       {p.note && <div className="text-xs opacity-70 mb-4">{p.note}</div>}
@@ -1131,7 +1131,7 @@ const PackageCard = ({ p }: { p: DetailPkg }) => {
         {p.features.map((f) => {
           const isFree = f.startsWith("FREE:");
           const isWebsite = isFree && f.toLowerCase().includes("website");
-          const isSoftware = isFree && (f.toLowerCase().includes("software") || f.toLowerCase().includes("digibusiness"));
+          const isSoftware = isFree && (f.toLowerCase().includes("software") || f.toLowerCase().includes("digi biz os"));
 
           if (isFree) {
             return (

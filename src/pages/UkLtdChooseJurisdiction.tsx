@@ -61,7 +61,7 @@ const packages: Pkg[] = [
       "Digital Copy of All Documents (PDF)",
       "Digital Shares Certificate",
       "ID Verification Included",
-      "FREE: 30-Day DigiBusiness Software Free Trial",
+      "FREE: 30-Day Digi Biz OS Free Trial",
       "12/6 Phone & WhatsApp Support",
     ],
   },
@@ -82,7 +82,7 @@ const packages: Pkg[] = [
       "Digital Shares Certificate",
       "ID Verification Included",
       "FREE: 4-Page Business Website (Domain Not Included)",
-      "FREE: 30-Day DigiBusiness Software Free Trial",
+      "FREE: 30-Day Digi Biz OS Free Trial",
     ],
   },
   {
@@ -102,7 +102,7 @@ const packages: Pkg[] = [
       "ID Verification Included",
       "Director Service Address",
       "FREE: 4-Page Business Website (Domain Not Included)",
-      "FREE: 30-Day DigiBusiness Software Free Trial",
+      "FREE: 30-Day Digi Biz OS Free Trial",
     ],
   },
   {
@@ -122,7 +122,7 @@ const packages: Pkg[] = [
       "ID Verification Included",
       "Director Service Address",
       "FREE: 4-Page Business Website (Domain Not Included)",
-      "FREE: 30-Day DigiBusiness Software Free Trial",
+      "FREE: 30-Day Digi Biz OS Free Trial",
     ],
   },
 ];
@@ -270,7 +270,7 @@ const UkLtdChooseJurisdiction = () => {
                   )}
                   <div className="mt-1.5 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-[10px] font-bold text-cyan-400 tracking-wide w-fit">
                     <Sparkles className="w-3 h-3 text-cyan-400" />
-                    FREE: 30-DAY DIGIBUSINESS SOFTWARE TRIAL
+                    FREE: 30-DAY DIGI BIZ OS TRIAL
                   </div>
                   {p.processing && (
                     <p className="mt-1 text-xs opacity-70">Processing: {p.processing}</p>
@@ -279,7 +279,7 @@ const UkLtdChooseJurisdiction = () => {
                     {p.features.map((f) => {
                       const isFree = f.startsWith("FREE:");
                       const isWebsite = isFree && f.toLowerCase().includes("website");
-                      const isSoftware = isFree && (f.toLowerCase().includes("software") || f.toLowerCase().includes("digibusiness"));
+                      const isSoftware = isFree && (f.toLowerCase().includes("software") || f.toLowerCase().includes("digi biz os"));
 
                       if (isFree) {
                         return (

@@ -57,11 +57,11 @@ const BankingCheckout = () => {
     });
   }
 
-  // Universal bonus: 30-Day DigiBusiness Software Free Trial included with all banking services
+  // Universal bonus: 30-Day Digi Biz OS Free Trial included with all banking services
   items.push({
     id: "free-software-trial-30d",
-    name: "30-Day DigiBusiness Software Free Trial",
-    description: "DigiBusiness Software (Digi Biz OS Gen 2) full desktop license key with 12 AI engines — 30 days completely free (£0.00)",
+    name: "30-Day Digi Biz OS Free Trial",
+    description: "Digi Biz OS (Gen 2) full desktop license key with 12 AI engines — 30 days completely free (£0.00)",
     price: 0,
     fixed: true,
   });

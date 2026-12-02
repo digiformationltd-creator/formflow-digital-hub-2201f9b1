@@ -163,7 +163,7 @@ const BankingProviderPage = () => {
             )}
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-500/15 border border-cyan-500/35 text-xs font-bold text-cyan-300">
               <Sparkles className="w-4 h-4 text-cyan-400 flex-shrink-0" />
-              <span>FREE 30-Day DigiBusiness Software Trial</span>
+              <span>FREE 30-Day Digi Biz OS Trial</span>
             </div>
           </div>
 
