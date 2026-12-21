@@ -20,9 +20,9 @@ const Index = () => {
   useScrollReveal();
 
   useSeo({
-    title: "UK LTD & US LLC Formation, Global Banking & AI Software Development | DigiFormation",
+    title: "UK & US Company Formation, Compliance & Software | DigiFormation",
     description:
-      "Official DigiFormation platform — Fully-managed UK Limited Company & US LLC formation for non-residents worldwide, international business banking, Stripe/PayPal gateways, custom software, CRM/ERP development, and AI agents.",
+      "Launch and manage your business across borders with UK and US company formation, compliance support, payment guidance and custom software.",
     keywords:
       "register UK limited company online, US LLC formation non resident, UK LTD formation 2026, Companies House ID verification, EIN without SSN, ITIN application, BOI report FinCEN, UK UTR HMRC, VAT registration UK, business bank account non resident, Stripe non resident, PayPal worldwide, Payoneer Wise WorldFirst Tide Airwallex Mercury, Delaware LLC Wyoming LLC, Amazon FBA UK LTD, Shopify Stripe worldwide, software development UK, AI agents, WhatsApp AI agent, CRM development, ERP development, Digi Biz OS, 3D web development",
     path: "/",
