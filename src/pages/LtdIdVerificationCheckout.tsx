@@ -34,7 +34,7 @@ const LtdIdVerificationCheckout = () => {
         eyebrow="UK · Compliance"
         fixedPackageName="LTD ID Verification"
         liveSelfieMode="upload"
-        liveSelfieLink="https://verify.didit.me/u/dzhdYtifRt-jeb3kZsSptg"
+        liveSelfieLink="https://kyc.falconsecommerce.com"
         showCompanyName
         companyNameOptional
         showRole
