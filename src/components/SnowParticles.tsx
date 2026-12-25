@@ -15,8 +15,10 @@ function drawSnowflake(
   ctx.save();
   ctx.translate(x, y);
   ctx.rotate(angle);
-  ctx.strokeStyle = `rgba(210, 236, 255, ${alpha})`;
-  ctx.lineWidth = Math.max(0.8, r * 0.14);
+  ctx.strokeStyle = `rgba(220, 242, 255, ${alpha})`;
+  ctx.shadowColor = `rgba(170, 220, 255, ${alpha * 0.8})`;
+  ctx.shadowBlur = 4;
+  ctx.lineWidth = Math.max(1.1, r * 0.16);
   ctx.lineCap = "round";
 
   for (let i = 0; i < 6; i++) {
@@ -53,10 +55,10 @@ const SnowParticles = () => {
     const flakes = Array.from({ length: count }, () => ({
       x: Math.random() * width,
       y: Math.random() * height,
-      r: Math.random() * 4.5 + 3.5, // small & classy: 3.5px - 8px radius
-      vy: Math.random() * 0.55 + 0.25, // gently falling downward
-      vx: (Math.random() - 0.5) * 0.25,
-      a: Math.random() * 0.35 + 0.18, // soft translucent freeze effect
+      r: Math.random() * 5 + 4, // crisp visible size: 4px - 9px radius
+      vy: Math.random() * 1.4 + 0.85, // noticeably faster falling speed
+      vx: (Math.random() - 0.5) * 0.4,
+      a: Math.random() * 0.4 + 0.55, // clearly visible icy-blue white (0.55 - 0.95)
       drift: Math.random() * Math.PI * 2,
       angle: Math.random() * Math.PI * 2,
       spin: (Math.random() - 0.5) * 0.008,
