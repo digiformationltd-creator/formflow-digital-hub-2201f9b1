@@ -82,9 +82,8 @@ const DigiNav = () => {
             </a>
           </div>
         </div>
-        {/* Mini utility menu (Software & AI, Web Dev, Blog, Insights, About, FAQ) */}
+        {/* Mini utility menu (Web Dev, Blog, Insights, About, FAQ) */}
         <div className="hidden lg:flex items-center gap-4 text-xs font-medium opacity-90">
-          <Link to="/software-development" className="hover:text-primary transition whitespace-nowrap">Software &amp; AI</Link>
           <Link to="/web-development" className="hover:text-primary transition whitespace-nowrap">Web Dev</Link>
           <Link to="/blog" className="hover:text-primary transition whitespace-nowrap">Blog</Link>
           <Link to="/insights" className="hover:text-primary transition whitespace-nowrap">Insights</Link>
@@ -163,6 +162,7 @@ const DigiNav = () => {
                 </div>
               </div>
             ))}
+            <NavLink to="/software-development" className="text-sm hover:opacity-80 transition whitespace-nowrap">Software &amp; AI</NavLink>
 
             {/* Packages quick-access pill */}
             <div className="relative group">
