@@ -122,8 +122,9 @@ export const template = {
   subject: (d: Props) => {
     const who = (d.customerName && String(d.customerName).trim()) || d.customerEmail || 'New customer'
     const svc = d.service || 'Digiformation'
+    const pkg = d.packageName && d.packageName !== svc ? ` (${d.packageName})` : ''
     const ref = d.orderRef ? ` [${d.orderRef}]` : ''
-    return `New order from ${who} — ${svc}${d.packageName ? ` (${d.packageName})` : ''}${ref}`
+    return `New order from ${who} - ${svc}${pkg}${ref}`
   },
   displayName: 'Order notification (business)',
   previewData: {
