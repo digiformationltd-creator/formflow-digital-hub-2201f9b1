@@ -8,6 +8,7 @@ import SnowParticles from "@/components/SnowParticles";
 import DigiServicesSlider from "@/components/DigiServicesSlider";
 import DigiStats from "@/components/DigiStats";
 import DigiServices from "@/components/DigiServices";
+import UkBusinessAddressSection from "@/components/home/UkBusinessAddressSection";
 import DigiWhyChoose from "@/components/DigiWhyChoose";
 import DigiAbout from "@/components/DigiAbout";
 import DigiTrustBar from "@/components/DigiTrustBar";
@@ -39,6 +40,7 @@ const Index = () => {
         <div id="stats"><DigiStats /></div>
         <div id="services-overview"><DigiServicesSlider /></div>
         <div id="services"><DigiServices /></div>
+        <UkBusinessAddressSection />
         <div id="case-studies"><DigiCaseStudies /></div>
         <div id="why-choose"><DigiWhyChoose /></div>
         <div id="trust"><DigiTrustBar /></div>
