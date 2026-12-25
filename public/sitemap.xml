@@ -153,4 +153,10 @@
   <url><loc>https://www.digiformation.co.uk/privacy-policy</loc></url>
   <url><loc>https://www.digiformation.co.uk/terms</loc></url>
   <url><loc>https://www.digiformation.co.uk/usa-services/us-llc-formation/choose-state</loc></url>
+  <url>
+    <loc>https://www.digiformation.co.uk/uk-shelf-companies</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>

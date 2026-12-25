@@ -129,6 +129,7 @@ const DigiNav = () => {
           <div className="hidden lg:flex items-center gap-2 xl:gap-5 text-xs xl:text-sm">
             <NavLink to="/" className={({ isActive }) => `transition ${isActive ? "text-primary font-bold" : "hover:opacity-80"}`}>Home</NavLink>
             <NavLink to="/id-verification" className={({ isActive }) => `transition font-semibold whitespace-nowrap ${isActive ? "text-primary underline underline-offset-4" : "text-primary hover:text-primary/80"}`}>ID Verification</NavLink>
+            <NavLink to="/uk-shelf-companies" className={({ isActive }) => `transition font-semibold whitespace-nowrap ${isActive ? "text-primary underline underline-offset-4" : "hover:opacity-80"}`}>UK Shelf Companies</NavLink>
             
             {navGroups.map((g) => (
               <div key={g.label} className="relative group">
@@ -154,7 +155,6 @@ const DigiNav = () => {
               </div>
             ))}
             <NavLink to="/software-development" className="text-sm hover:opacity-80 transition">Software & AI</NavLink>
-            <NavLink to="/web-development" className="text-sm hover:opacity-80 transition">Web Dev</NavLink>
 
             {/* More dropdown for the rest */}
             <div className="relative group">
@@ -232,6 +232,9 @@ const DigiNav = () => {
             </Link>
             <Link to="/id-verification" onClick={() => setOpen(false)} className="block px-4 py-2.5 text-sm rounded-lg hover:bg-primary/10 font-semibold text-primary">
               ID Verification
+            </Link>
+            <Link to="/uk-shelf-companies" onClick={() => setOpen(false)} className="block px-4 py-2.5 text-sm rounded-lg hover:bg-primary/10 font-semibold">
+              UK Shelf Companies
             </Link>
             {navGroups.map((g) => (
               <div key={g.label} className="border-t border-border/40 mt-1 pt-1">

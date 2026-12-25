@@ -109,12 +109,36 @@ const BlogPost = () => {
             </div>
           )}
 
-          <section aria-labelledby="topic-services-heading" className="glass glass-tint-pink rounded-2xl p-8 mt-6">
-            <h2 id="topic-services-heading" className="font-display text-xl font-semibold mb-4">Explore {topic.title.toLowerCase()}</h2>
-            <ul className="space-y-2 text-sm">
-              {topic.links.map((link) => <li key={link.path}><Link to={link.path} className="text-primary hover:underline">→ {link.label}</Link></li>)}
-              <li><Link to="/contact" className="text-primary hover:underline">Discuss this guide with DigiFormation</Link></li>
+          <section aria-labelledby="topic-services-heading" className="glass glass-tint-pink rounded-2xl p-6 md:p-8 mt-6 border border-primary/20">
+            <h2 id="topic-services-heading" className="font-display text-xl font-semibold mb-2">
+              Need help with {topic.title.toLowerCase()}?
+            </h2>
+            <p className="text-sm opacity-80 mb-5">
+              Speak directly with our team about your company setup, compliance deadlines, or next steps — clear scope, no obligation.
+            </p>
+            <ul className="space-y-2 text-sm mb-6">
+              {topic.links.map((link) => (
+                <li key={link.path}>
+                  <Link to={link.path} className="text-primary hover:underline inline-flex items-center gap-1.5">
+                    → {link.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
+            <div className="flex flex-col sm:flex-row gap-3">
+              <Button asChild variant="hero" className="rounded-full">
+                <a
+                  href={`https://wa.me/923164467464?text=${encodeURIComponent(`Hi DigiFormation, I just read "${post.title}" and would like guidance.`)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ask on WhatsApp <ArrowRight className="w-4 h-4" />
+                </a>
+              </Button>
+              <Button asChild variant="outline" className="rounded-full">
+                <Link to="/contact">Submit an Enquiry</Link>
+              </Button>
+            </div>
           </section>
         </div>
       </article>

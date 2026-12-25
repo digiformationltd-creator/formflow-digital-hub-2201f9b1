@@ -24,38 +24,47 @@ const PRIVATE_PREFIXES = [
 ];
 
 const CORE = {
-  "/": ["UK & US Company Formation, Compliance & Software | DigiFormation", "Launch and manage your business across borders with UK and US company formation, compliance support, payment guidance and custom software."],
-  "/id-verification": ["Companies House ID Verification | Personal Code Help | DigiFormation", "Get support with Companies House identity verification and your personal code. Guidance for UK directors, PSCs and overseas founders."],
-  "/uk-services/ltd-id-verification": ["UK LTD Director & PSC ID Verification Service | DigiFormation", "Complete UK LTD director and PSC identity verification under ECCTA rules. Fast guided checks, document support and personal code assistance."],
-  "/about": ["About DigiFormation | Company Formation & Business Technology", "Learn about DigiFormation, its services, operating approach and practical support for UK, Pakistan and international founders."],
-  "/linktree": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon."],
-  "/link": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon."],
-  "/link-tree": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon."],
-  "/links": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon."],
-  "/bio": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon."],
-  "/tree": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon."],
-  "/social": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon."],
-  "/socials": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon."],
-  "/contact": ["Contact DigiFormation | Get Company Setup Support", "Contact DigiFormation to discuss UK or US company formation, compliance support, payment setup or business technology services."],
-  "/packages": ["DigiFormation Pricing & Service Packages", "Compare UK formation, registered office, compliance, US LLC and business technology services. Review inclusions, exclusions and current fees."],
-  "/faq": ["DigiFormation FAQs | Company Formation & Business Services", "Find answers about UK and US company formation, identity verification, compliance, payment setup and DigiFormation services."],
-  "/blog": ["Company Formation & Business Guides | DigiFormation", "Read practical guides on UK company formation, Companies House requirements, US LLCs, business payments and business technology."],
-  "/insights": ["Business Setup Insights & Resources | DigiFormation", "Explore research and practical resources for international founders managing companies, payments and business technology."],
-  "/software-development": ["Custom Software Development | SaaS & Business Systems | DigiFormation", "Plan and build custom software, SaaS products, CRM/ERP systems, workflow automation and AI agents tailored to your workflows."],
-  "/web-development": ["Web Development Services | Ecommerce & Shopify | DigiFormation", "Website and ecommerce development for UK and international businesses, including Shopify builds, custom React sites and integrations."],
-  "/uk-services": ["UK Company Services & Compliance Support | DigiFormation", "Explore UK company formation, registered office, identity verification and filing support for founders operating in the UK and overseas."],
-  "/uk-services/uk-ltd-formation": ["Register a UK Company as a Non-Resident | DigiFormation", "Register a UK limited company from overseas. Get support with Companies House identity verification, a registered office address and the setup process."],
-  "/uk-services/registered-office-address": ["Virtual Business Address UK | Registered Office | DigiFormation", "Explore a UK registered office and business address service, including mail-handling, scanning and forwarding options available."],
-  "/uk-services/uk-vat-registration": ["UK VAT Registration for Overseas Businesses | DigiFormation", "Understand whether your business needs UK VAT registration and get support with the applicable HMRC process and ongoing obligations."],
-  "/uk-compliance": ["UK Company Compliance & Filing Services | DigiFormation", "Get support with UK company filings, annual accounts, confirmation statements and company record changes. Review scope, fees and deadlines."],
-  "/uk-compliance/annual-accounts-filing": ["UK Company Annual Accounts Filing | DigiFormation", "Get support preparing and filing eligible UK company annual accounts. Check requirements, deadlines, pricing and the information you need."],
-  "/uk-compliance/confirmation-statement": ["Confirmation Statement Filing | Companies House | DigiFormation", "Get help preparing and filing your Companies House confirmation statement. Check what is required, the due date and the current filing fee."],
-  "/uk-compliance/ad01-form-post": ["File AD01 Form by Post — Address Change (£50) | DigiFormation", "Official AD01 postal filing service for UK LTDs (£50). Change your registered office address even without an authentication code or mail access."],
-  "/usa-services": ["US LLC, EIN & ITIN Services for Founders | DigiFormation", "Explore US LLC formation and eligible EIN or ITIN support for international founders, with clear service scope and ongoing obligations."],
-  "/usa-services/us-llc-formation": ["US LLC for Non-Residents | Formation & Compliance | DigiFormation", "Explore US LLC formation support for non-residents, including state selection information, EIN guidance and ongoing compliance considerations."],
-  "/usa-services/ein-number": ["How to Get an EIN Without an SSN | DigiFormation", "Learn how non-US applicants can request an EIN, what Form SS-4 involves and what information may be required by the IRS."],
-  "/usa-services/itin-number": ["How to Get an ITIN | Non-US Applicant Guidance | DigiFormation", "Understand the ITIN application process, Form W-7 and document requirements for eligible applicants who do not qualify for an SSN."],
-  "/banks-payment-solutions": ["International Business Payment Solutions | DigiFormation", "Compare business payment and account setup options for international companies. Provider eligibility and approval depend on each provider."],
+  "/": ["UK & US Company Formation, Compliance & Software | DigiFormation", "Launch and manage your business across borders with UK and US company formation, compliance support, payment guidance and custom software.", "UK & US Company Formation, Compliance & Business Software"],
+  "/id-verification": ["Companies House ID Verification | Personal Code Help | DigiFormation", "Get support with Companies House identity verification and your personal code. Guidance for UK directors, PSCs and overseas founders.", "Companies House Identity Verification & Personal Code Help"],
+  "/uk-services/ltd-id-verification": ["UK LTD Director & PSC ID Verification Service | DigiFormation", "Complete UK LTD director and PSC identity verification under ECCTA rules. Fast guided checks, document support and personal code assistance.", "UK LTD Director & PSC ID Verification Service"],
+  "/about": ["About DigiFormation | Company Formation & Business Technology", "Learn about DigiFormation, its services, operating approach and practical support for UK, Pakistan and international founders.", "About DigiFormation Ltd"],
+  "/linktree": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon.", "DigiFormation Ltd — Official Links & Services"],
+  "/link": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon.", "DigiFormation Ltd — Official Links & Services"],
+  "/link-tree": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon.", "DigiFormation Ltd — Official Links & Services"],
+  "/links": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon.", "DigiFormation Ltd — Official Links & Services"],
+  "/bio": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon.", "DigiFormation Ltd — Official Links & Services"],
+  "/tree": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon.", "DigiFormation Ltd — Official Links & Services"],
+  "/social": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon.", "DigiFormation Ltd — Official Links & Services"],
+  "/socials": ["DigiFormation LTD | Official Links & Services Hub", "UK & USA company formation, international banking setup, corporate compliance, bespoke websites, and intelligent business software. Founded by Muhammad Haroon.", "DigiFormation Ltd — Official Links & Services"],
+  "/contact": ["Contact DigiFormation | Get Company Setup Support", "Contact DigiFormation to discuss UK or US company formation, compliance support, payment setup or business technology services.", "Contact DigiFormation Ltd"],
+  "/packages": ["DigiFormation Pricing & Service Packages", "Compare UK formation, registered office, compliance, US LLC and business technology services. Review inclusions, exclusions and current fees.", "Pricing & Service Packages"],
+  "/faq": ["DigiFormation FAQs | Company Formation & Business Services", "Find answers about UK and US company formation, identity verification, compliance, payment setup and DigiFormation services.", "Frequently Asked Questions"],
+  "/blog": ["Company Formation & Business Guides | DigiFormation", "Read practical guides on UK company formation, Companies House requirements, US LLCs, business payments and business technology.", "Company Formation & Business Guides"],
+  "/insights": ["Business Setup Insights & Resources | DigiFormation", "Explore research and practical resources for international founders managing companies, payments and business technology.", "Business Setup Insights & Resources"],
+  "/software-development": ["Software Development Services & Custom Software | DigiFormation", "Custom software development services, SaaS products, CRM/ERP systems, workflow automation and AI agents built by a dedicated software development company.", "Custom Software Development Services"],
+  "/web-development": ["Web Development Services | Ecommerce & Shopify | DigiFormation", "Website and ecommerce development for UK and international businesses, including Shopify builds, custom React sites and integrations.", "Website & Ecommerce Development Services"],
+  "/partners/bulk-uk-company-formation": ["Bulk UK Company Formation & B2B Partner Programme | DigiFormation", "Dedicated bulk UK company formation and compliance portal support for UK immigration consultants, law firms, accountants and professional advisers.", "Bulk UK Company Formation & B2B Partner Programme"],
+  "/ai-automation": ["AI Automation Services & WhatsApp AI Agents | DigiFormation", "Automate customer support, lead qualification, CRM workflows and business operations with custom AI agents and Digi Biz OS.", "AI Automation Services & WhatsApp AI Agents"],
+  "/digital-marketing-seo": ["Technical SEO, International SEO, AEO & GEO Services | DigiFormation", "Grow qualified organic traffic with technical SEO, ecommerce SEO, international SEO, AEO, GEO and GA4 conversion tracking.", "Technical SEO, AEO & GEO Services"],
+  "/uk-shelf-companies": ["UK Shelf Companies for Sale | Ready-Made Companies & B2B Partners", "Buy UK shelf companies and ready-made limited companies through DigiFormation. B2B company supply, ownership transfers, Companies House filings and ongoing administration.", "UK Shelf Companies for Sale & B2B Company Supply Services"],
+  "/uk-services": ["UK Company Services & Compliance Support | DigiFormation", "Explore UK company formation, registered office, identity verification and filing support for founders operating in the UK and overseas.", "UK Company Services & Compliance Support"],
+  "/uk-services/uk-ltd-formation": ["UK Company Formation Service for Non-Residents | DigiFormation", "Trusted UK company formation service for residents and non-residents worldwide, including offshore company formation UK support, ID verification and registered office setup.", "UK Limited Company Formation Service for Non-Residents"],
+  "/uk-services/registered-office-address": ["Virtual Business Address UK | Registered Office | DigiFormation", "Explore a UK registered office and business address service, including mail-handling, scanning and forwarding options available.", "UK Registered Office & Virtual Business Address"],
+  "/uk-services/uk-vat-registration": ["UK VAT Registration for Overseas Businesses | DigiFormation", "Understand whether your business needs UK VAT registration and get support with the applicable HMRC process and ongoing obligations.", "UK VAT Registration for Overseas Businesses"],
+  "/uk-services/utr-codes": ["UK UTR Number & Corporation Tax Codes | DigiFormation", "Guidance on requesting and managing your UK company Unique Taxpayer Reference (UTR) and HMRC activation codes.", "UK UTR Number & HMRC Corporation Tax Codes"],
+  "/uk-compliance": ["UK Company Compliance & Filing Services | DigiFormation", "Get support with UK company filings, annual accounts, confirmation statements and company record changes. Review scope, fees and deadlines.", "UK Company Compliance & Filing Services"],
+  "/uk-compliance/annual-accounts-filing": ["UK Company Annual Accounts Filing | DigiFormation", "Get support preparing and filing eligible UK company annual accounts. Check requirements, deadlines, pricing and the information you need.", "UK Company Annual Accounts Filing Service"],
+  "/uk-compliance/confirmation-statement": ["Confirmation Statement Filing | Companies House | DigiFormation", "Get help preparing and filing your Companies House confirmation statement. Check what is required, the due date and the current filing fee.", "Companies House Confirmation Statement Filing"],
+  "/uk-compliance/ad01-form-post": ["File AD01 Form by Post — Address Change (£50) | DigiFormation", "Official AD01 postal filing service for UK LTDs (£50). Change your registered office address even without an authentication code or mail access.", "File AD01 Form by Post — Registered Office Change"],
+  "/uk-compliance/company-name-change": ["UK Company Name Change Service | Companies House | DigiFormation", "Change your UK limited company name accurately with Companies House resolution and filing support.", "UK Limited Company Name Change Service"],
+  "/uk-compliance/director-appoint-remove": ["Appoint or Remove a UK Company Director | DigiFormation", "File Companies House director appointments or terminations accurately for your UK limited company.", "Appoint or Remove a UK Company Director"],
+  "/uk-compliance/psc-secretary-appoint-remove": ["PSC & Company Secretary Changes | Companies House | DigiFormation", "Update Persons with Significant Control (PSC) and company secretary records with Companies House.", "Update PSC & Company Secretary Records"],
+  "/uk-compliance/shareholder-appoint-remove": ["UK Company Shareholder Changes & Share Updates | DigiFormation", "Update shareholder records and share allocations for your UK limited company with structured filing support.", "UK Company Shareholder Changes & Updates"],
+  "/usa-services": ["US LLC, EIN & ITIN Services for Founders | DigiFormation", "Explore US LLC formation and eligible EIN or ITIN support for international founders, with clear service scope and ongoing obligations.", "US LLC, EIN & ITIN Services for International Founders"],
+  "/usa-services/us-llc-formation": ["US LLC for Non-Residents | Formation & Compliance | DigiFormation", "Explore US LLC formation support for non-residents, including state selection information, EIN guidance and ongoing compliance considerations.", "US LLC Formation for Non-Residents"],
+  "/usa-services/ein-number": ["How to Get an EIN Without an SSN | DigiFormation", "Learn how non-US applicants can request an EIN, what Form SS-4 involves and what information may be required by the IRS.", "EIN Registration Service for Non-US Applicants"],
+  "/usa-services/itin-number": ["How to Get an ITIN | Non-US Applicant Guidance | DigiFormation", "Understand the ITIN application process, Form W-7 and document requirements for eligible applicants who do not qualify for an SSN.", "ITIN Application Assistance for Non-US Applicants"],
+  "/banks-payment-solutions": ["UK Payment Gateways & International Payment Solutions | DigiFormation", "Compare UK payment gateways, payment providers UK, and international payment systems for eligible UK companies. Provider eligibility and approval depend on each provider.", "UK Payment Gateways & International Payment Solutions"],
 };
 
 function escapeHtml(value) {
@@ -125,8 +134,8 @@ function getMetadata(pathname, blogs, insights) {
     };
   }
   if (CORE[pathname]) {
-    const [title, description] = CORE[pathname];
-    return { title, description, h1: humanize(pathname), type: "WebPage" };
+    const [title, description, h1] = CORE[pathname];
+    return { title, description, h1: h1 || humanize(pathname), type: "WebPage" };
   }
   if (blogs.has(pathname)) return blogs.get(pathname);
   if (insights.has(pathname)) return insights.get(pathname);
@@ -159,7 +168,7 @@ function removeDynamicHead(html) {
 function buildHtml(template, pathname, metadata) {
   const canonical = `${SITE}${pathname === "/" ? "/" : pathname}`;
   const robots = metadata.noindex ? "noindex, nofollow" : "index, follow, max-image-preview:large";
-  const entityGraph = fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/<script\s+type="application\/ld\+json">([\s\S]*?)<\/script>/i)?.[1];
+  const entityGraph = fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i)?.[1];
   const schema = [
     {
       "@context": "https://schema.org",

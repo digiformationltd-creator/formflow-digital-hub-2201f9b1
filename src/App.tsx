@@ -30,6 +30,10 @@ const WebDevelopment = lazy(() => import("./pages/CorePages").then((m) => ({ def
 const Privacy = lazy(() => import("./pages/CorePages").then((m) => ({ default: m.Privacy })));
 const Terms = lazy(() => import("./pages/CorePages").then((m) => ({ default: m.Terms })));
 const SoftwareDevelopment = lazy(() => import("./pages/SoftwareDevelopment"));
+const PartnersBulkFormation = lazy(() => import("./pages/PartnersBulkFormation"));
+const AiAutomation = lazy(() => import("./pages/AiAutomation"));
+const DigitalMarketingSeo = lazy(() => import("./pages/DigitalMarketingSeo"));
+const UkShelfCompanies = lazy(() => import("./pages/UkShelfCompanies"));
 const BlogIndex = lazy(() => import("./pages/BlogIndex"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
 const InsightPage = lazy(() => import("./pages/InsightPage").then((m) => ({ default: m.InsightPage })));
@@ -156,6 +160,10 @@ const App = () => (
           <Route path="/ai-agents" element={<SoftwareDevelopment />} />
           <Route path="/web-development" element={<WebDevelopment />} />
           <Route path="/3d-interactive-animated-web" element={<WebDevelopment />} />
+          <Route path="/partners/bulk-uk-company-formation" element={<PartnersBulkFormation />} />
+          <Route path="/ai-automation" element={<AiAutomation />} />
+          <Route path="/digital-marketing-seo" element={<DigitalMarketingSeo />} />
+          <Route path="/uk-shelf-companies" element={<UkShelfCompanies />} />
           <Route path="/client-area" element={<ClientArea />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
