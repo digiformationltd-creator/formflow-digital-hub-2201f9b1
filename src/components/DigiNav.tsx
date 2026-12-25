@@ -85,7 +85,7 @@ const DigiNav = () => {
         {/* Mini utility menu (Software & AI, Web Dev, Blog, Insights, About, FAQ) */}
         <div className="hidden lg:flex items-center gap-4 text-xs font-medium opacity-90">
           <Link to="/software-development" className="hover:text-primary transition whitespace-nowrap">Software &amp; AI</Link>
-          <Link to="/web-development" className="hover:text-primary transition whitespace-nowrap">Web Dev</Link>
+          <Link to="/web-development" className="hover:text-primary transition whitespace-nowrap">Web Development</Link>
           <Link to="/blog" className="hover:text-primary transition whitespace-nowrap">Blog</Link>
           <Link to="/insights" className="hover:text-primary transition whitespace-nowrap">Insights</Link>
           <Link to="/about" className="hover:text-primary transition whitespace-nowrap">About</Link>
@@ -122,7 +122,7 @@ const DigiNav = () => {
         )}
       </div>
       <div className="container mx-auto mt-1 sm:mt-2 xl:mt-4 px-3 sm:px-4">
-        <nav className="flex items-center justify-between gap-2 pl-1 sm:pl-2 pr-2 sm:pr-3 py-1.5 sm:py-2 xl:py-2.5">
+        <nav className="flex items-end justify-between gap-2 pl-1 sm:pl-2 pr-2 sm:pr-3 py-1.5 sm:py-2 xl:py-2.5">
           {/* Logo */}
           <Link to="/" className="flex items-center shrink-0 group" aria-label="Digiformation home">
             <img 
@@ -135,7 +135,7 @@ const DigiNav = () => {
           </Link>
 
           {/* Desktop links */}
-          <div className="hidden lg:flex items-center gap-2 xl:gap-5 text-xs xl:text-sm">
+          <div className="hidden lg:flex items-center gap-2 xl:gap-5 text-xs xl:text-sm pb-1">
             <NavLink to="/" className={({ isActive }) => `transition ${isActive ? "text-primary font-bold" : "hover:opacity-80"}`}>Home</NavLink>
             <NavLink to="/id-verification" className={({ isActive }) => `transition font-semibold whitespace-nowrap ${isActive ? "text-primary underline underline-offset-4" : "text-primary hover:text-primary/80"}`}>ID Verification</NavLink>
             <NavLink to="/uk-shelf-companies" className={({ isActive }) => `transition font-semibold whitespace-nowrap ${isActive ? "text-primary underline underline-offset-4" : "hover:opacity-80"}`}>UK Shelf Companies</NavLink>
