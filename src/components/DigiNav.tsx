@@ -7,7 +7,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { recoverSession } from "@/lib/auth/session";
 import { toast } from "sonner";
 import { setNavDrawerOpen } from "@/lib/nav-drawer";
-import logo from "@/assets/digiformation-logo.png";
+import logo from "@/assets/digiformation-logo-official.webp";
 
 const topLinks = [
   { name: "Home", path: "/" },
@@ -129,7 +129,7 @@ const DigiNav = () => {
               alt="Digiformation Ltd logo — UK & US company formation, banking and payment gateway specialists" 
               width="240" 
               height="56" 
-              className="h-12 sm:h-14 xl:h-16 w-auto object-contain transition-transform group-hover:scale-[1.02]" 
+              className="h-14 sm:h-16 xl:h-20 w-auto object-contain transition-transform group-hover:scale-[1.02]" 
             />
           </Link>
 
