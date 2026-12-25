@@ -47,6 +47,7 @@ const ANON_ALLOWED_TEMPLATES = new Set([
 const ADMIN_ONLY_TEMPLATES = new Set([
   'order-completed',
   'order-in-progress',
+  'order-cancelled',
   'document-uploaded',
   'address-renewal-reminder',
   'confirmation-statement-reminder',

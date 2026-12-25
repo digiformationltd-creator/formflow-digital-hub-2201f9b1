@@ -15,6 +15,7 @@ import { template as orderNotification } from './order-notification.tsx'
 import { template as welcome } from './welcome.tsx'
 import { template as orderCompleted } from './order-completed.tsx'
 import { template as orderInProgress } from './order-in-progress.tsx'
+import { template as orderCancelled } from './order-cancelled.tsx'
 import { template as documentUploaded } from './document-uploaded.tsx'
 import { template as ticketReceived } from './ticket-received.tsx'
 import { template as addressRenewalReminder } from './address-renewal-reminder.tsx'
@@ -33,6 +34,7 @@ export const TEMPLATES: Record<string, TemplateEntry> = {
   'welcome': welcome,
   'order-completed': orderCompleted,
   'order-in-progress': orderInProgress,
+  'order-cancelled': orderCancelled,
   'document-uploaded': documentUploaded,
   'ticket-received': ticketReceived,
   'address-renewal-reminder': addressRenewalReminder,
