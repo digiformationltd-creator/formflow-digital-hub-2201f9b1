@@ -5,7 +5,7 @@ import {
 
 export const SITE_NAME = 'Digiformation Ltd'
 export const SITE_URL = 'www.digiformation.co.uk'
-export const LOGO_URL = 'https://www.digiformation.co.uk/digiformation-logo.png'
+export const LOGO_URL = 'https://www.digiformation.co.uk/digiformation-logo-black.png'
 
 // Grey + white palette (softer than pure black)
 export const INK = '#4b5563'        // headings, accents — medium grey
