@@ -121,8 +121,8 @@ const DigiNav = () => {
           </Link>
         )}
       </div>
-      <div className="container mx-auto mt-1 sm:mt-2 xl:mt-4 px-3 sm:px-4">
-        <nav className="flex items-end justify-between gap-2 pl-1 sm:pl-2 pr-2 sm:pr-3 py-1.5 sm:py-2 xl:py-2.5">
+      <div className="container mx-auto mt-1 sm:mt-1.5 xl:mt-2 px-3 sm:px-4">
+        <nav className="flex items-end justify-between gap-2 pl-1 sm:pl-2 pr-2 sm:pr-3 py-1 sm:py-1.5 xl:py-1.5">
           {/* Logo */}
           <Link to="/" className="flex items-center shrink-0 group" aria-label="Digiformation home">
             <img 
