@@ -82,6 +82,15 @@ const DigiNav = () => {
             </a>
           </div>
         </div>
+        {/* Mini utility menu (Software & AI, Web Dev, Blog, Insights, About, FAQ) */}
+        <div className="hidden lg:flex items-center gap-4 text-xs font-medium opacity-90">
+          <Link to="/software-development" className="hover:text-primary transition whitespace-nowrap">Software &amp; AI</Link>
+          <Link to="/web-development" className="hover:text-primary transition whitespace-nowrap">Web Dev</Link>
+          <Link to="/blog" className="hover:text-primary transition whitespace-nowrap">Blog</Link>
+          <Link to="/insights" className="hover:text-primary transition whitespace-nowrap">Insights</Link>
+          <Link to="/about" className="hover:text-primary transition whitespace-nowrap">About</Link>
+          <Link to="/faq" className="hover:text-primary transition whitespace-nowrap">FAQ</Link>
+        </div>
         {user ? (
           <div className="flex items-center gap-1.5 shrink-0">
             <Link
@@ -154,29 +163,6 @@ const DigiNav = () => {
                 </div>
               </div>
             ))}
-            <NavLink to="/software-development" className="text-sm hover:opacity-80 transition">Software & AI</NavLink>
-
-            {/* More dropdown for the rest */}
-            <div className="relative group">
-              <button className="flex items-center gap-1 text-sm hover:opacity-80 transition">
-                More
-                <ChevronDown className="w-3.5 h-3.5 transition-transform group-hover:rotate-180" />
-              </button>
-              <div className="absolute top-full right-0 pt-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
-                <div className="min-w-[200px] glass rounded-xl p-2">
-                  {[
-                    { name: "Blog", path: "/blog" },
-                    { name: "Insights", path: "/insights" },
-                    { name: "About", path: "/about" },
-                    { name: "FAQ", path: "/faq" },
-                  ].map((l) => (
-                    <Link key={l.path} to={l.path} className="block px-4 py-2 text-sm rounded-md hover:bg-primary/10 transition">
-                      {l.name}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            </div>
 
             {/* Packages quick-access pill */}
             <div className="relative group">
