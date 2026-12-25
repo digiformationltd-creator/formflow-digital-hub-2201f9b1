@@ -583,27 +583,24 @@ Deno.serve(async (req) => {
 
   try {
     if (!SMTP_PASS) throw new Error('SMTP_PASS secret not configured')
-    const { SMTPClient } = await import('https://deno.land/x/denomailer@1.6.0/mod.ts')
-    const client = new SMTPClient({
-      connection: {
-        hostname: SMTP_HOST,
-        port: SMTP_PORT,
-        tls: SMTP_PORT === 465,               // 465 = implicit TLS; 587 = STARTTLS
-        auth: { username: SMTP_USER, password: SMTP_PASS },
-      },
+    const nodemailer = (await import('npm:nodemailer@6.9.16')).default
+    const transporter = nodemailer.createTransport({
+      host: SMTP_HOST,
+      port: SMTP_PORT,
+      secure: SMTP_PORT === 465, // 465 = implicit TLS; 587 = STARTTLS
+      auth: { user: SMTP_USER, pass: SMTP_PASS },
     })
-    await client.send({
+    await transporter.sendMail({
       // From aligns with the authenticated mailbox so SPF/DKIM/DMARC pass.
       from: `${SITE_NAME} <${SMTP_USER}>`,
       to: effectiveRecipient,
       subject: resolvedSubject,
       html,
-      content: plainText || 'This email requires an HTML-capable client.',
+      text: plainText || 'This email requires an HTML-capable client.',
       ...(unsubscribeToken
         ? { headers: { 'List-Unsubscribe': `<https://${FROM_DOMAIN}/unsubscribe?token=${unsubscribeToken}>` } }
         : {}),
     })
-    await client.close()
   } catch (sendErr) {
     const msg = (sendErr instanceof Error ? sendErr.message : String(sendErr)).slice(0, 300)
     console.error('SMTP send failed', { error: msg, templateName, effectiveRecipient })
